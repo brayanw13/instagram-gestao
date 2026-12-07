@@ -30,7 +30,9 @@ def main():
     ini = dt.date.fromisoformat(cron["inicio"])
     novos = []
     for p in cron["posts"]:
-        pasta = f"dia-{p['dia']:02d}_{slug(p['tema'])}"
+        slot = p.get("slot")
+        base = f"dia-{p['dia']:02d}" + (f"-{slot:02d}" if slot else "")
+        pasta = f"{base}_{slug(p['tema'])}"
         pngs = sorted((src / pasta).glob("slide-*.png"), key=lambda f: int(f.stem.split("-")[1]))
         if len(pngs) != len(p["slides"]):
             raise SystemExit(f"{pasta}: esperava {len(p['slides'])} slides, achei {len(pngs)}")
@@ -42,7 +44,7 @@ def main():
             Image.open(f).convert("RGB").save(jpg, "JPEG", quality=92, optimize=True, progressive=False)
             imagens.append(jpg.relative_to(repo).as_posix())
         novos.append({
-            "id": f"{a.ciclo}_dia-{p['dia']:02d}",
+            "id": f"{a.ciclo}_{base}",
             "data": (ini + dt.timedelta(days=p["dia"] - 1)).isoformat(),
             "tema": p["tema"],
             "formato": p["formato"],
@@ -50,16 +52,20 @@ def main():
             "legenda": p["legenda"],
             "hashtags": p["hashtags"],
         })
+        if p.get("hora"):
+            novos[-1]["hora"] = p["hora"]
+        if p.get("etapa"):
+            novos[-1]["etapa"] = p["etapa"]
 
     agenda_f = repo / "agenda.json"
     agenda = json.loads(agenda_f.read_text(encoding="utf-8")) if agenda_f.exists() else []
     ids = {n["id"] for n in novos}
     agenda = [x for x in agenda if x["id"] not in ids] + novos
-    agenda.sort(key=lambda x: (x["data"], x["id"]))
-    datas = [x["data"] for x in agenda]
-    dup = {d for d in datas if datas.count(d) > 1}
+    agenda.sort(key=lambda x: (x["data"], x.get("hora", ""), x["id"]))
+    chaves = [(x["data"], x.get("hora", "")) for x in agenda]
+    dup = {c for c in chaves if chaves.count(c) > 1}
     if dup:
-        raise SystemExit(f"Mais de um post na mesma data: {sorted(dup)}")
+        raise SystemExit(f"Mais de um post no mesmo dia e horário: {sorted(dup)}")
     agenda_f.write_text(json.dumps(agenda, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"OK: {len(novos)} posts do ciclo {a.ciclo} na agenda ({novos[0]['data']} a {novos[-1]['data']})")
 
