@@ -174,25 +174,39 @@ def main():
         log("Teste concluído. Nada foi publicado.")
         return
 
-    if not do_dia:
-        log("Nada agendado para hoje.")
+    # Vários posts por dia: cada post tem "hora" (HH:MM, Brasília). Nas execuções agendadas,
+    # publica no máximo MAX_POR_EXECUCAO post(s) cuja hora já passou (o mais antigo primeiro),
+    # o que espalha os posts ao longo do dia. Posts de ontem que ficaram para trás também entram.
+    # Post sem "hora" (ciclos antigos) conta como 00:00.
+    manual = bool((os.environ.get("DATA") or "").strip())
+    agora = dt.datetime.now(BRT)
+    hoje = agora.date().isoformat()
+    ontem = (agora.date() - dt.timedelta(days=1)).isoformat()
+    hhmm = agora.strftime("%H:%M")
+    if manual:
+        cand = [p for p in agenda if p["data"] == data and (data < hoje or p.get("hora", "00:00") <= hhmm)]
+        limite = int(os.environ.get("MAX_POR_EXECUCAO") or 50)
+    else:
+        cand = [p for p in agenda if p["data"] == ontem or (p["data"] == hoje and p.get("hora", "00:00") <= hhmm)]
+        limite = int(os.environ.get("MAX_POR_EXECUCAO") or 1)
+    pendentes = sorted((p for p in cand if p["id"] not in publicados), key=lambda p: (p["data"], p.get("hora", "00:00")))
+    futuros = [p for p in do_dia if p["id"] not in publicados and p not in pendentes]
+    log(f"Pendentes com horário vencido: {len(pendentes)} | ainda por vir hoje: {len(futuros)} | limite desta execução: {limite}")
+    if not pendentes:
+        log("Nada a publicar agora.")
         return
-    for p in do_dia:
+    for p in pendentes[:limite]:
         chave = p["id"]
-        if chave in publicados:
-            log(f"{chave} já publicado em {publicados[chave]['em']}. Pulando.")
-            continue
         if len(p["imagens"]) > 10:
             raise Falha(f"{chave}: carrossel com {len(p['imagens'])} imagens (máx. 10)")
         urls = [url_publica(i) for i in p["imagens"]]
         for u in urls:
             checar_imagem(u)
-        log(f"Publicando {chave} ({p['tema']}, {len(urls)} imagem(ns))...")
+        log(f"Publicando {chave} ({p['tema']}, {p.get('hora', '')}, {len(urls)} imagem(ns))...")
         mid, link = criar_e_publicar(ig, urls, montar_legenda(p))
         publicados[chave] = {"em": dt.datetime.now(BRT).isoformat(timespec="seconds"), "media_id": mid, "link": link}
         (RAIZ / "publicados.json").write_text(json.dumps(publicados, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         log(f"Publicado: {link or mid}")
-
 
 if __name__ == "__main__":
     try:
