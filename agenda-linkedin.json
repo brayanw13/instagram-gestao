@@ -291,112 +291,2389 @@
       "#pme"
     ],
     "arquivo": "posts-linkedin/2026-11_ciclo-01/dia-22_custo-real-do-funcionario/imagem.jpg",
-    "alt": "O salário não é o custo do seu funcionário. É só a parte que aparece no contracheque."
+    "alt": "O salário não é o custo do seu funcionário. É só a parte que aparece no contracheque.",
+    "hora": "12:00"
   },
   {
-    "id": "2026-11_ciclo-01_dia-23",
+    "id": "2026-12_ciclo-02_dia-01-01",
     "data": "2026-12-09",
-    "tema": "Contratação",
+    "tema": "5 erros do primeiro negócio",
     "formato": "documento",
-    "texto": "Contrate devagar. Demita rápido. A maioria das PMEs faz exatamente o contrário.\n\nContrata no desespero, porque a equipe está sobrecarregada, e depois demora meses para admitir que não deu certo. As duas pontas custam caro.\n\nQuatro passos que reduzem muito o erro:\n\n1. Defina o resultado esperado, não só as tarefas. \"Atender clientes\" é tarefa. \"Responder 100% dos clientes em até 1 hora\" é resultado.\n2. Teste na prática. Uma tarefa real de 1 hora diz mais do que três entrevistas.\n3. Combine os primeiros 90 dias por escrito: o que a pessoa precisa entregar no mês 1, 2 e 3.\n4. Avalie no meio do caminho. Se não está funcionando em 45 dias, raramente vai funcionar em 6 meses.\n\nO passo 3 protege os dois lados. A pessoa sabe exatamente o que se espera dela, e a avaliação deixa de ser opinião.\n\nQual desses passos falta no processo de contratação da sua empresa?",
+    "texto": "5 erros que quase todo mundo comete no primeiro negócio.\nO 3º é o mais caro.\n\nAbrir um negócio sem errar é impossível. Mas dá para evitar os erros mais caros.\n\nOs mais comuns: dinheiro gasto antes da primeira venda, preço copiado do concorrente e conta da empresa misturada com a pessoal. Os três têm o mesmo problema: você perde a referência do que está funcionando.\n\nQual desses você já cometeu (ou está cometendo)?",
     "hashtags": [
-      "#recrutamento",
-      "#gestaodepessoas",
-      "#lideranca"
+      "#empreendedorismo",
+      "#errosdeempreendedor",
+      "#negocios"
     ],
-    "arquivo": "posts-linkedin/2026-11_ciclo-01/dia-23_contratacao/documento.pdf",
-    "titulo_documento": "Contratação: 4 passos para errar menos na próxima vaga"
+    "hora": "07:00",
+    "etapa": "topo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-01-01_5-erros-do-primeiro-negocio/documento.pdf",
+    "titulo_documento": "5 erros do primeiro negócio"
   },
   {
-    "id": "2026-11_ciclo-01_dia-24",
-    "data": "2026-12-10",
-    "tema": "Delegar x largar",
-    "formato": "texto",
-    "texto": "\"Eu delego, mas ninguém faz direito.\"\n\nEssa frase é comum entre donos de empresa. Na maioria das vezes, o problema não está na equipe. Está na forma de passar a tarefa.\n\nTem diferença entre delegar e largar.\n\nLargar é \"resolve isso aí\", sem prazo, sem padrão de qualidade, e a cobrança só aparece quando dá errado.\n\nDelegar é transferir a tarefa junto com o contexto: qual resultado se espera, para quando, como saber se ficou bom. E acompanhar de perto no começo, soltando aos poucos conforme a pessoa ganha autonomia.\n\nDelegar dá mais trabalho nas primeiras semanas. É esse tempo investido no início que devolve o seu tempo depois. Quem pula essa etapa acaba refazendo a tarefa e concluindo que \"é mais rápido eu mesmo fazer\".\n\nPense na última tarefa que você passou e não saiu como esperava: ela foi delegada ou largada?",
-    "hashtags": [
-      "#lideranca",
-      "#delegar",
-      "#gestaodeequipes"
-    ]
-  },
-  {
-    "id": "2026-11_ciclo-01_dia-25",
-    "data": "2026-12-11",
-    "tema": "Crescer consome caixa",
-    "formato": "imagem",
-    "texto": "Vender mais pode quebrar a sua empresa.\n\nParece contraditório, mas a conta é simples. Se você compra e paga antes de receber, cada venda a mais exige dinheiro adiantado. Quanto maior a empresa fica, mais capital de giro ela precisa.\n\nNo exemplo da imagem, com ciclo financeiro de 45 dias e custos de 60% do faturamento:\n\n→ faturando R$ 100 mil por mês, a empresa precisa de R$ 90 mil de capital de giro\n→ faturando R$ 200 mil, precisa de R$ 180 mil\n\nDobrar as vendas dobrou o dinheiro que precisa estar disponível antes de a venda virar caixa. Se esse dinheiro não existe, a empresa cresce no papel e quebra na conta bancária.\n\nAntes de acelerar, faça a conta do ciclo financeiro e garanta o caixa para o novo tamanho, seja com capital próprio, renegociação de prazos ou crédito planejado.\n\nSua empresa já passou aperto justamente num mês de vendas recorde?",
-    "hashtags": [
-      "#capitaldegiro",
-      "#crescimento",
-      "#gestaofinanceira"
-    ],
-    "arquivo": "posts-linkedin/2026-11_ciclo-01/dia-25_crescer-consome-caixa/imagem.jpg",
-    "alt": "Vender mais pode quebrar sua empresa. Quanto mais você cresce, mais capital de giro precisa ter."
-  },
-  {
-    "id": "2026-11_ciclo-01_dia-26",
-    "data": "2026-12-12",
-    "tema": "Dívida boa x ruim",
+    "id": "2026-12_ciclo-02_dia-01-02",
+    "data": "2026-12-09",
+    "tema": "5 dicas de gestão para até 10 pessoas",
     "formato": "documento",
-    "texto": "Dívida não é o problema. O problema é para que você usa o dinheiro.\n\nDívida boa financia algo que gera retorno maior que os juros, com parcela que cabe no caixa. Uma máquina que aumenta a produção, um estoque que gira rápido, uma reforma que traz mais clientes.\n\nDívida ruim cobre prejuízo recorrente, paga outra dívida ou entra sem plano de retorno.\n\nAntes de pegar qualquer crédito, três perguntas:\n\n1. Esse dinheiro vai gerar mais do que custa?\n2. A parcela cabe no caixa mesmo num mês ruim?\n3. Se eu não pegar, o que acontece?\n\nSe a resposta da terceira for \"não consigo pagar a folha\", o problema não é falta de crédito. É falta de margem ou de controle de caixa. O empréstimo só empurra o problema para frente, com juros.\n\nCompare o custo total do empréstimo, não só a parcela, com o retorno que ele vai trazer.\n\nVocê já fez essas perguntas antes de assinar o último empréstimo da empresa?",
-    "hashtags": [
-      "#credito",
-      "#gestaofinanceira",
-      "#pme"
-    ],
-    "arquivo": "posts-linkedin/2026-11_ciclo-01/dia-26_divida-boa-x-ruim/documento.pdf",
-    "titulo_documento": "Dívida boa x dívida ruim: o teste antes de pegar crédito"
-  },
-  {
-    "id": "2026-11_ciclo-01_dia-27",
-    "data": "2026-12-13",
-    "tema": "Preço por valor",
-    "formato": "texto",
-    "texto": "Custo + margem diz o preço mínimo que você pode cobrar. O valor que o cliente percebe diz o máximo.\n\nQuem precifica só pelo custo deixa dinheiro na mesa toda vez que entrega mais valor do que cobra. E isso é mais comum do que parece, principalmente em serviços.\n\nEntre o mínimo e o máximo existem quatro referências:\n\n→ custo: o que você gasta para entregar\n→ preço mínimo: custo + margem que paga a estrutura\n→ concorrência: o que o cliente compara\n→ valor percebido: quanto o cliente perde, ou deixa de ganhar, se não tiver o que você vende\n\nO teto está na última. Um serviço que evita uma multa de R$ 20 mil não vale só o custo das horas trabalhadas. Vale uma fração do problema que ele resolve.\n\nEntre o mínimo e o teto está a sua estratégia de preço. Cobrar perto do mínimo pode fazer sentido para ganhar mercado, desde que seja uma escolha e não falta de conta.\n\nQuando foi a última vez que você revisou seus preços olhando o valor e não só o custo?",
-    "hashtags": [
-      "#precificacao",
-      "#estrategia",
-      "#vendas"
-    ]
-  },
-  {
-    "id": "2026-11_ciclo-01_dia-28",
-    "data": "2026-12-14",
-    "tema": "Metas",
-    "formato": "imagem",
-    "texto": "\"Crescer em 2027\" não é meta. É desejo.\n\nMeta precisa de três coisas: número, prazo e responsável. Sem uma delas, não tem como cobrar, e chega dezembro sem ninguém saber se cumpriu.\n\n→ \"Crescer\" vira \"faturar R$ 1,2 milhão até dezembro de 2027\"\n→ \"Melhorar o atendimento\" vira \"responder 100% dos clientes em até 1 hora até março\"\n→ e cada meta ganha ao lado o nome de quem responde por ela\n\nOutro erro comum é ter metas demais. Dez metas é o mesmo que nenhuma, porque a atenção se divide e nada recebe esforço suficiente.\n\nAproveite o fim de ano: escreva no máximo 3 metas para 2027 nesse formato.\n\nQuais são as suas 3?",
-    "hashtags": [
-      "#metas",
-      "#planejamento",
-      "#gestaoempresarial"
-    ],
-    "arquivo": "posts-linkedin/2026-11_ciclo-01/dia-28_metas/imagem.jpg",
-    "alt": "\"Crescer em 2027\" não é meta. É desejo."
-  },
-  {
-    "id": "2026-11_ciclo-01_dia-29",
-    "data": "2026-12-15",
-    "tema": "Planejamento anual em 1 página",
-    "formato": "documento",
-    "texto": "Seu planejamento de 2027 cabe em uma página. Se não cabe, ninguém vai usar.\n\nMuita empresa faz um planejamento longo em dezembro, apresenta em janeiro e esquece em fevereiro. O modelo de uma página resolve isso porque dá para revisar todo mês em poucos minutos.\n\nSão 5 blocos:\n\n1. Onde estamos: os números de 2026\n2. Para onde vamos: as 3 metas de 2027\n3. Como: as 3 a 5 iniciativas principais\n4. Quanto custa: orçamento e caixa\n5. Como vamos acompanhar: a reunião mensal de resultados\n\nQuase tudo o que entrou nesta série cabe em algum bloco: ponto de equilíbrio e DRE no primeiro, posicionamento e SWOT cruzada no terceiro, ciclo financeiro no quarto.\n\nReserve uma tarde, monte o seu e cole na parede. Plano que fica na gaveta não é plano.\n\nSe quiser ajuda para estruturar o da sua empresa, me manda uma mensagem.",
-    "hashtags": [
-      "#planejamento",
-      "#planejamentoestrategico",
-      "#pme"
-    ],
-    "arquivo": "posts-linkedin/2026-11_ciclo-01/dia-29_planejamento-anual-em-1-pagina/documento.pdf",
-    "titulo_documento": "Planejamento anual em 1 página: modelo para PMEs"
-  },
-  {
-    "id": "2026-11_ciclo-01_dia-30",
-    "data": "2026-12-16",
-    "tema": "Encerramento da série",
-    "formato": "texto",
-    "texto": "30 dias, 30 conceitos de gestão.\n\nTermino hoje a série sobre gestão estratégica para PMEs. Se você aplicar só três, sua empresa já fecha 2027 melhor do que fechou 2026. Os três que eu começaria amanhã:\n\n1. Calcular o ponto de equilíbrio. Sem ele, você não sabe se o mês foi bom.\n2. Separar as contas da empresa das pessoais, com pró-labore fixo. Sem isso, nenhum outro número é confiável.\n3. Fazer a reunião mensal de resultados. É ela que transforma os números em decisão.\n\nNenhum dos três exige sistema caro ou consultoria. Exige disciplina para fazer todo mês.\n\nObrigado a quem acompanhou até aqui. Qual conceito foi mais útil para você? Os mais citados nos comentários viram conteúdo aprofundado na próxima série.\n\nE se quiser um diagnóstico da gestão da sua empresa, me manda uma mensagem.",
+    "texto": "Sua empresa tem até 10 pessoas?\nEstas 5 práticas resolvem boa parte dos problemas de gestão:\n\nEmpresa pequena não precisa de estrutura de empresa grande. Precisa de poucas práticas, bem feitas, toda semana.\n\nMeta clara, reunião curta, processo escrito, caixa acompanhado e feedback frequente. Se você implantar uma por mês, em cinco meses a empresa funciona de outro jeito.\n\nQual delas falta na sua empresa?",
     "hashtags": [
       "#gestaoempresarial",
-      "#pme",
-      "#empreendedorismo"
-    ]
+      "#lideranca",
+      "#processos"
+    ],
+    "hora": "08:30",
+    "etapa": "meio",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-01-02_5-dicas-de-gestao-para-ate-10-pessoas/documento.pdf",
+    "titulo_documento": "5 dicas de gestão para até 10 pessoas"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-01-03",
+    "data": "2026-12-09",
+    "tema": "Análise vertical da DRE",
+    "formato": "documento",
+    "texto": "Como analisar uma DRE de verdade:\ncomece pela análise vertical.\n\nA DRE em reais mostra o tamanho do negócio. A DRE em percentual mostra a saúde dele.\n\nNa análise vertical, cada linha é dividida pelo faturamento. Com isso, você descobre quanto de cada R$ 100 vai para mercadoria, impostos, despesas variáveis e estrutura, e quanto sobra.\n\nO próximo passo é comparar esses percentuais mês a mês. É aí que os problemas aparecem.",
+    "hashtags": [
+      "#gestaofinanceira",
+      "#analisefinanceira",
+      "#controladoria"
+    ],
+    "hora": "10:00",
+    "etapa": "fundo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-01-03_analise-vertical-da-dre/documento.pdf",
+    "titulo_documento": "Análise vertical da DRE"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-01-04",
+    "data": "2026-12-09",
+    "tema": "MEI em 5 passos",
+    "formato": "documento",
+    "texto": "Quer abrir sua primeira empresa e não sabe por onde começar?\nSe o seu negócio cabe no MEI, dá para abrir sem pagar nada pela abertura.\n\nO MEI é o jeito mais simples de tirar o primeiro CNPJ: abertura gratuita, imposto fixo por mês (de R$ 82,05 a R$ 87,05 em 2026, conforme a atividade) e direito a INSS.\n\nMas ele tem limites: faturamento de até R$ 81 mil por ano, no máximo 1 funcionário e nada de sócio. Se o seu negócio não cabe nisso, o caminho é abrir uma ME com contador desde o início.\n\nFicou alguma dúvida sobre abrir o seu? Pergunta aqui nos comentários.",
+    "hashtags": [
+      "#empreendedorismo",
+      "#cnpj",
+      "#abrirempresa"
+    ],
+    "hora": "11:30",
+    "etapa": "topo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-01-04_mei-em-5-passos/documento.pdf",
+    "titulo_documento": "MEI em 5 passos"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-01-05",
+    "data": "2026-12-09",
+    "tema": "Quanto sobra vendendo marmita",
+    "formato": "documento",
+    "texto": "Quanto sobra de verdade vendendo marmita em casa?\nFiz a conta completa, com os custos que quase todo mundo esquece.\n\nConta de exemplo, não promessa de ganho. Ela serve para mostrar o raciocínio.\n\nO erro mais comum de quem vende comida em casa é olhar só o ingrediente. Embalagem, gás, energia e taxa da maquininha parecem pouco, mas somados podem levar 20% do preço.\n\nE o número que mais importa não é o total do mês: é quanto você ganha por hora trabalhada. É ele que diz se vale a pena continuar, aumentar o preço ou mudar o cardápio.\n\nQuer que eu faça a conta de outro negócio? Comenta qual.",
+    "hashtags": [
+      "#empreendedorismo",
+      "#marmitafit",
+      "#rendaextra"
+    ],
+    "hora": "12:30",
+    "etapa": "topo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-01-05_quanto-sobra-vendendo-marmita/documento.pdf",
+    "titulo_documento": "Quanto sobra vendendo marmita"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-01-06",
+    "data": "2026-12-09",
+    "tema": "Controladoria em PME",
+    "formato": "documento",
+    "texto": "Controladoria não é coisa só de empresa grande.\n\nControladoria é o que transforma o financeiro em informação para decisão. Não é o contador (que cuida do fiscal) nem o caixa (que paga e recebe): é quem organiza os números e mostra o que eles significam.\n\nEm empresa pequena, pode ser o próprio dono, um funcionário do administrativo ou um consultor algumas horas por mês. O essencial é a rotina: registrar, comparar e alertar.\n\nQuem faz esse papel na sua empresa?",
+    "hashtags": [
+      "#gestaoempresarial",
+      "#gestaofinanceira",
+      "#financas"
+    ],
+    "hora": "14:00",
+    "etapa": "meio",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-01-06_controladoria-em-pme/documento.pdf",
+    "titulo_documento": "Controladoria em PME"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-01-07",
+    "data": "2026-12-09",
+    "tema": "Métricas essenciais do varejo",
+    "formato": "documento",
+    "texto": "Tem uma loja?\nEstas são as métricas que você precisa acompanhar:\n\nVarejo tem muitos números, e é fácil se perder em relatório. Estas métricas cobrem as três perguntas principais: estou vendendo bem? Estou ganhando dinheiro com o que vendo? Meu estoque está saudável?\n\nAcompanhe todas no mesmo dia da semana, sempre comparando com a semana anterior e com o mesmo período do ano passado.\n\nQual delas você ainda não acompanha?",
+    "hashtags": [
+      "#gestaofinanceira",
+      "#indicadores",
+      "#kpi"
+    ],
+    "hora": "16:00",
+    "etapa": "fundo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-01-07_metricas-essenciais-do-varejo/documento.pdf",
+    "titulo_documento": "Métricas essenciais do varejo"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-01-08",
+    "data": "2026-12-09",
+    "tema": "3 coisas antes de sair do CLT",
+    "formato": "documento",
+    "texto": "Antes de pedir demissão para empreender, tenha estas 3 coisas.\n\nMuita gente sai do emprego no impulso e volta um ano depois, sem reserva e desanimada com a ideia de empreender.\n\nA transição que costuma dar certo é gradual: começar o negócio em paralelo, provar que existem clientes pagando e só sair quando o lucro estiver perto do seu custo de vida (ou quando a reserva cobrir a diferença por vários meses).\n\nVocê está em qual dessas três etapas?",
+    "hashtags": [
+      "#empreendedorismo",
+      "#sairdoclt",
+      "#transicaodecarreira"
+    ],
+    "hora": "18:00",
+    "etapa": "topo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-01-08_3-coisas-antes-de-sair-do-clt/documento.pdf",
+    "titulo_documento": "3 coisas antes de sair do CLT"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-01-09",
+    "data": "2026-12-09",
+    "tema": "Depois da Black Friday: o que analisar",
+    "formato": "documento",
+    "texto": "A Black Friday passou.\nAntes de comemorar o faturamento, olhe estes números:\n\nFaturamento alto na Black Friday nem sempre significa lucro alto. Descontos agressivos, frete grátis e anúncio caro podem consumir a margem inteira.\n\nFaça a análise agora, enquanto os números estão frescos: margem real, clientes novos, estoque que sobrou e impacto no caixa. Ela vai guiar o planejamento de 2027.\n\nSua Black Friday deu lucro?",
+    "hashtags": [
+      "#gestaoempresarial",
+      "#varejo",
+      "#analise"
+    ],
+    "hora": "19:30",
+    "etapa": "meio",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-01-09_depois-da-black-friday-o-que-analisar/documento.pdf",
+    "titulo_documento": "Depois da Black Friday: o que analisar"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-01-10",
+    "data": "2026-12-09",
+    "tema": "Natal: 4 ações para vender mais",
+    "formato": "documento",
+    "texto": "Faltam poucos dias para o Natal.\nAinda dá tempo de vender mais com o que você já tem.\n\nDezembro é o mês em que mais gente compra sem pesquisar muito: quer resolver o presente rápido.\n\nPor isso funcionam as ações que facilitam a decisão: kit pronto, embalagem inclusa e prazo claro de entrega. Nenhuma delas exige criar produto novo ou investir em anúncio.\n\nE não esqueça de quem já comprou de você: é o público que mais confia na sua marca.\n\nQual delas você vai testar?",
+    "hashtags": [
+      "#empreendedorismo",
+      "#natal",
+      "#vendas"
+    ],
+    "hora": "21:00",
+    "etapa": "topo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-01-10_natal-4-acoes-para-vender-mais/documento.pdf",
+    "titulo_documento": "Natal: 4 ações para vender mais"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-02-01",
+    "data": "2026-12-10",
+    "tema": "Faturamento não é salário",
+    "formato": "imagem",
+    "texto": "Faturamento não é salário.\nSe entrou R$ 10 mil na conta, não quer dizer que R$ 10 mil são seus.\n\nUm dos erros mais comuns de quem começa: olhar o dinheiro que entrou e gastar como se fosse renda pessoal.\n\nParte do que entra já tem dono: fornecedor, imposto, embalagem, taxa da maquininha. O que é seu de verdade é o que sobra depois disso, e é desse valor que deve sair a sua retirada.\n\nSalve para lembrar no próximo mês bom.",
+    "hashtags": [
+      "#empreendedorismo",
+      "#financaspessoais",
+      "#lucro"
+    ],
+    "hora": "07:00",
+    "etapa": "topo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-02-01_faturamento-nao-e-salario/imagem.jpg",
+    "alt": "Faturamento não é salário. Se entrou R$ 10 mil na conta, não quer dizer que R$ 10 mil são seus."
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-02-02",
+    "data": "2026-12-10",
+    "tema": "Os 5 canais de aquisição",
+    "formato": "documento",
+    "texto": "De onde vêm os clientes da sua empresa?\nOs 5 canais mais comuns:\n\nCada canal tem custo, velocidade e público diferentes. Não existe o melhor canal: existe o melhor para o seu negócio, neste momento.\n\nO primeiro passo é saber de onde vêm os clientes de hoje. Uma pergunta simples na hora da venda já dá essa informação. Com ela, você sabe onde investir mais e onde parar de gastar.\n\nQual canal traz mais clientes para você?",
+    "hashtags": [
+      "#gestaoempresarial",
+      "#vendas",
+      "#aquisicaodeclientes"
+    ],
+    "hora": "08:30",
+    "etapa": "meio",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-02-02_os-5-canais-de-aquisicao/documento.pdf",
+    "titulo_documento": "Os 5 canais de aquisição"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-02-03",
+    "data": "2026-12-10",
+    "tema": "Da DRE para a ação: 5 gatilhos",
+    "formato": "documento",
+    "texto": "Olhar a DRE e não mudar nada é perda de tempo.\nUse estes gatilhos:\n\nA DRE só tem valor quando vira decisão. Estes cinco gatilhos cobrem os problemas mais comuns e o primeiro movimento para cada um.\n\nFaça a análise vertical e horizontal no começo do mês, identifique qual gatilho disparou e defina uma ação com responsável e prazo. No mês seguinte, confira se o número mudou.\n\nSalve como roteiro para o fechamento do mês.",
+    "hashtags": [
+      "#gestaofinanceira",
+      "#tomadadedecisao",
+      "#controladoria"
+    ],
+    "hora": "10:00",
+    "etapa": "fundo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-02-03_da-dre-para-a-acao-5-gatilhos/documento.pdf",
+    "titulo_documento": "Da DRE para a ação: 5 gatilhos"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-02-04",
+    "data": "2026-12-10",
+    "tema": "Quanto custa manter um MEI",
+    "formato": "imagem",
+    "texto": "Quanto custa manter um MEI por mês em 2026?\nUm valor fixo, pago até o dia 20, mesmo sem faturar:\n\nO DAS do MEI é calculado sobre o salário mínimo (R$ 1.621 em 2026): 5% vão para o INSS, mais R$ 1 de ICMS para comércio e indústria e R$ 5 de ISS para serviços.\n\nEsse valor garante aposentadoria, auxílio-doença e salário-maternidade, desde que pago em dia. E ele vence mesmo nos meses sem venda, então coloque no seu custo fixo.\n\nAtenção: em janeiro o salário mínimo muda e o DAS muda junto.",
+    "hashtags": [
+      "#empreendedorismo",
+      "#das",
+      "#cnpj"
+    ],
+    "hora": "11:30",
+    "etapa": "topo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-02-04_quanto-custa-manter-um-mei/imagem.jpg",
+    "alt": "Quanto custa manter um MEI por mês em 2026? Um valor fixo, pago até o dia 20, mesmo sem faturar:"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-02-05",
+    "data": "2026-12-10",
+    "tema": "Valide sua ideia em 7 dias",
+    "formato": "documento",
+    "texto": "Antes de gastar um real no seu negócio, faça este teste de 7 dias.\n\nA forma mais barata de descobrir se uma ideia funciona é tentar vender antes de produzir.\n\nAmigos e família vão dizer que a ideia é ótima. O teste real é pedir dinheiro: um sinal, uma pré-venda, um pedido pago. Se ninguém paga, o problema pode estar no preço, no público ou na forma de apresentar. Ajuste uma coisa por vez e teste de novo.\n\nTem uma ideia guardada? Me conta nos comentários.",
+    "hashtags": [
+      "#empreendedorismo",
+      "#ideiadenegocio",
+      "#validacao"
+    ],
+    "hora": "12:30",
+    "etapa": "topo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-02-05_valide-sua-ideia-em-7-dias/documento.pdf",
+    "titulo_documento": "Valide sua ideia em 7 dias"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-02-06",
+    "data": "2026-12-10",
+    "tema": "Feedback em 3 partes",
+    "formato": "documento",
+    "texto": "Feedback que funciona tem 3 partes:\n\n“Você precisa melhorar o atendimento” não ajuda ninguém a melhorar. A pessoa não sabe o quê, quando nem por quê.\n\nO modelo situação, comportamento e impacto deixa o feedback específico e menos pessoal. Ele serve também para elogiar: “Na entrega de ontem, você avisou o cliente do atraso antes que ele perguntasse. Ele elogiou o atendimento.”\n\nSalve e use na próxima conversa com a sua equipe.",
+    "hashtags": [
+      "#gestaoempresarial",
+      "#feedback",
+      "#gestaodepessoas"
+    ],
+    "hora": "14:00",
+    "etapa": "meio",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-02-06_feedback-em-3-partes/documento.pdf",
+    "titulo_documento": "Feedback em 3 partes"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-02-07",
+    "data": "2026-12-10",
+    "tema": "5 coisas para olhar todo mês",
+    "formato": "imagem",
+    "texto": "Todo começo de mês, olhe estas 5 coisas:\n\nNão é preciso olhar tudo, todo dia. Mas estas cinco coisas, uma vez por mês, mostram quase todos os problemas antes que fiquem grandes: lucro caindo, caixa apertando, dinheiro parado no estoque, cliente que não pagou e produto que vende mas não dá margem.\n\nColoque na agenda como um compromisso fixo. A constância vale mais que a profundidade.\n\nQual destas você não olha hoje?",
+    "hashtags": [
+      "#gestaofinanceira",
+      "#controladoria",
+      "#gestao"
+    ],
+    "hora": "16:00",
+    "etapa": "fundo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-02-07_5-coisas-para-olhar-todo-mes/imagem.jpg",
+    "alt": "Todo começo de mês, olhe estas 5 coisas:"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-02-08",
+    "data": "2026-12-10",
+    "tema": "Conta PJ no dia 1",
+    "formato": "imagem",
+    "texto": "Abra a conta PJ no mesmo dia em que tirar o CNPJ.\n\nMuita gente adia a conta PJ porque “ainda é pouco dinheiro”. É justamente no começo que separar faz mais diferença: é quando você está aprendendo quanto o negócio realmente gera.\n\nCom a conta separada, o extrato da empresa vira o seu relatório de vendas e despesas. E você passa a se pagar um valor definido, em vez de tirar quando precisa.\n\nJá separou a sua?",
+    "hashtags": [
+      "#empreendedorismo",
+      "#contapj",
+      "#financas"
+    ],
+    "hora": "18:00",
+    "etapa": "topo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-02-08_conta-pj-no-dia-1/imagem.jpg",
+    "alt": "Abra a conta PJ no mesmo dia em que tirar o CNPJ."
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-02-09",
+    "data": "2026-12-10",
+    "tema": "Cultura é o que se repete",
+    "formato": "documento",
+    "texto": "Cultura não é o que está escrito na parede.\nÉ o que acontece todo dia quando o dono não está olhando.\n\nToda empresa tem cultura, mesmo sem ter definido nenhuma. Ela é formada pelo que é recompensado, tolerado e punido no dia a dia.\n\nSe você promove quem vende mais mesmo tratando mal os colegas, a mensagem é clara, independentemente do que estiver escrito nos valores.\n\nQual dessas quatro perguntas mais te incomodou?",
+    "hashtags": [
+      "#gestaoempresarial",
+      "#lideranca",
+      "#gestaodepessoas"
+    ],
+    "hora": "19:30",
+    "etapa": "meio",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-02-09_cultura-e-o-que-se-repete/documento.pdf",
+    "titulo_documento": "Cultura é o que se repete"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-02-10",
+    "data": "2026-12-10",
+    "tema": "Os 10 primeiros clientes",
+    "formato": "documento",
+    "texto": "Sem dinheiro para anúncio?\nOs 10 primeiros clientes costumam vir daqui:\n\nAnúncio funciona melhor quando você já sabe o que vende e para quem. No começo, o caminho mais rápido é a sua rede.\n\nEscreva uma mensagem curta e pessoal: o que você está fazendo, para quem serve e como a pessoa pode comprar ou indicar. Mande uma por uma. Parece lento, mas é assim que vêm as primeiras vendas, os primeiros depoimentos e as primeiras indicações.\n\nSalve e coloque a meta: 50 mensagens esta semana.",
+    "hashtags": [
+      "#empreendedorismo",
+      "#vendas",
+      "#primeirosclientes"
+    ],
+    "hora": "21:00",
+    "etapa": "topo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-02-10_os-10-primeiros-clientes/documento.pdf",
+    "titulo_documento": "Os 10 primeiros clientes"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-03-01",
+    "data": "2026-12-11",
+    "tema": "Quanto cobrar pela sua hora",
+    "formato": "imagem",
+    "texto": "Quanto cobrar pela sua hora de trabalho?\nA conta que quase ninguém faz:\n\nQuem presta serviço costuma cobrar “o que o mercado cobra” sem saber se aquele valor paga as contas.\n\nA lógica é de trás para frente: quanto você precisa ganhar, quanto custa manter o negócio e quantas horas você realmente consegue vender no mês. Esse é o piso. Abaixo dele, você trabalha e não fecha a conta.\n\nFaz a sua conta e me conta: o seu preço atual está acima ou abaixo do mínimo?",
+    "hashtags": [
+      "#empreendedorismo",
+      "#precificacao",
+      "#servicos"
+    ],
+    "hora": "07:00",
+    "etapa": "topo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-03-01_quanto-cobrar-pela-sua-hora/imagem.jpg",
+    "alt": "Quanto cobrar pela sua hora de trabalho? A conta que quase ninguém faz:"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-03-02",
+    "data": "2026-12-11",
+    "tema": "Fluxo de caixa de 13 semanas",
+    "formato": "documento",
+    "texto": "O fluxo de caixa de 13 semanas mostra o aperto antes de ele chegar.\n\nO fluxo de caixa mensal esconde o problema: o mês pode fechar positivo e, mesmo assim, faltar dinheiro no dia 10, quando vence a folha.\n\nSemana a semana, por 13 semanas, você enxerga exatamente quando o caixa aperta e tem tempo para negociar prazo, antecipar cobrança ou segurar uma compra.\n\nVocê projeta o caixa com quantas semanas de antecedência?",
+    "hashtags": [
+      "#gestaoempresarial",
+      "#controladoria",
+      "#financas"
+    ],
+    "hora": "08:30",
+    "etapa": "meio",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-03-02_fluxo-de-caixa-de-13-semanas/documento.pdf",
+    "titulo_documento": "Fluxo de caixa de 13 semanas"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-03-03",
+    "data": "2026-12-11",
+    "tema": "Análise horizontal da DRE",
+    "formato": "documento",
+    "texto": "Análise horizontal: compare a DRE com o período anterior.\n\nNa análise horizontal, você calcula quanto cada linha variou em relação ao período anterior. O alerta mais importante: custo ou despesa crescendo mais rápido que o faturamento.\n\nNo exemplo, a empresa vendeu 5% a mais e lucrou 17% a menos. Sem essa comparação, o dono comemoraria o crescimento de vendas.\n\nUse o mesmo mês do ano anterior como referência principal, para descontar os efeitos sazonais.",
+    "hashtags": [
+      "#gestaofinanceira",
+      "#analisefinanceira",
+      "#indicadores"
+    ],
+    "hora": "10:00",
+    "etapa": "fundo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-03-03_analise-horizontal-da-dre/documento.pdf",
+    "titulo_documento": "Análise horizontal da DRE"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-03-04",
+    "data": "2026-12-11",
+    "tema": "Mito: precisa de muito dinheiro",
+    "formato": "documento",
+    "texto": "Mito: “preciso de muito dinheiro para abrir uma empresa”.\n\nNem todo negócio exige loja, estoque e investimento alto. Muitos começam com conhecimento, tempo e um celular.\n\nA regra que protege quem começa sem dinheiro: vender antes de comprar. Encomenda com sinal, pré-venda, serviço pago antes ou na entrega. Assim você não coloca dinheiro em algo que ninguém comprou.\n\nQual desses modelos combina com você?",
+    "hashtags": [
+      "#empreendedorismo",
+      "#negocioscompoucodinheiro",
+      "#comecardozero"
+    ],
+    "hora": "11:30",
+    "etapa": "topo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-03-04_mito-precisa-de-muito-dinheiro/documento.pdf",
+    "titulo_documento": "Mito: precisa de muito dinheiro"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-03-05",
+    "data": "2026-12-11",
+    "tema": "Concorrência não é problema",
+    "formato": "texto",
+    "texto": "Tem muita gente vendendo o mesmo que você?\nÓtimo: isso prova que existe demanda.\nO problema não é a concorrência. É você ser igual a ela.\n\nMercado sem concorrente às vezes é mercado sem cliente.\n\nSe outras pessoas vivem disso, já existe gente comprando. O seu trabalho é dar um motivo para escolherem você: atendimento mais rápido, especialização num público, entrega melhor, garantia, conveniência.\n\nSe você tivesse que explicar em uma frase por que comprar de você e não do concorrente, o que diria?",
+    "hashtags": [
+      "#empreendedorismo",
+      "#concorrencia",
+      "#diferencial"
+    ],
+    "hora": "12:30",
+    "etapa": "topo"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-03-06",
+    "data": "2026-12-11",
+    "tema": "Anúncio dá lucro? ROAS x margem",
+    "formato": "documento",
+    "texto": "Seu anúncio tem ROAS 4.\nIsso é bom?\nDepende da sua margem.\n\nMuita empresa comemora ROAS alto e não percebe que está perdendo dinheiro em cada venda que vem do anúncio.\n\nA conta que importa compara o anúncio com a margem de contribuição, não com o faturamento. Calcule o seu ROAS mínimo (1 ÷ margem) e use como linha de corte para cada campanha.\n\nQual é a margem dos seus produtos anunciados?",
+    "hashtags": [
+      "#gestaoempresarial",
+      "#roas",
+      "#marketingdigital"
+    ],
+    "hora": "14:00",
+    "etapa": "meio",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-03-06_anuncio-da-lucro-roas-x-margem/documento.pdf",
+    "titulo_documento": "Anúncio dá lucro? ROAS x margem"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-03-07",
+    "data": "2026-12-11",
+    "tema": "Ticket médio decomposto",
+    "formato": "imagem",
+    "texto": "Quer aumentar o ticket médio?\nPrimeiro, separe as duas partes dele.\n\nTicket médio subindo ou caindo não diz o motivo. Decompondo em peças por atendimento e preço médio por peça, você sabe onde agir.\n\nPara aumentar as peças por atendimento: venda complementar treinada, kits, produtos de impulso perto do caixa e vitrine montada em conjunto. Para aumentar o preço médio: mix e argumento de valor, não só remarcação.\n\nVocê acompanha as peças por atendimento da sua loja?",
+    "hashtags": [
+      "#gestaofinanceira",
+      "#varejo",
+      "#vendas"
+    ],
+    "hora": "16:00",
+    "etapa": "fundo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-03-07_ticket-medio-decomposto/imagem.jpg",
+    "alt": "Quer aumentar o ticket médio? Primeiro, separe as duas partes dele."
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-03-08",
+    "data": "2026-12-11",
+    "tema": "Sociedade: 4 combinados",
+    "formato": "documento",
+    "texto": "Sociedade entre amigos começa bem e termina mal quando ninguém combina isto antes:\n\nQuase toda briga de sócio é sobre algo que nunca foi combinado: um trabalha mais, o outro colocou mais dinheiro, ninguém sabe como sair.\n\nConversar sobre isso no início parece desconfiança. Na verdade, é o que protege a amizade quando o negócio der certo (ou quando der errado).\n\nMarca aqui o seu sócio (ou futuro sócio).",
+    "hashtags": [
+      "#empreendedorismo",
+      "#sociedade",
+      "#socios"
+    ],
+    "hora": "18:00",
+    "etapa": "topo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-03-08_sociedade-4-combinados/documento.pdf",
+    "titulo_documento": "Sociedade: 4 combinados"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-03-09",
+    "data": "2026-12-11",
+    "tema": "1:1 de 30 minutos",
+    "formato": "documento",
+    "texto": "A reunião que mais muda a relação líder–equipe:\no 1:1 de 30 minutos.\n\nEm empresa pequena, o líder conversa com todo mundo o dia inteiro, mas quase nunca tem uma conversa de verdade com cada pessoa.\n\nO 1:1 cria esse espaço: é onde aparecem os problemas antes de virarem pedido de demissão, e as ideias que ninguém fala na frente do grupo.\n\nVocê faz conversas individuais com a sua equipe?",
+    "hashtags": [
+      "#gestaoempresarial",
+      "#gestaodepessoas",
+      "#oneonone"
+    ],
+    "hora": "19:30",
+    "etapa": "meio",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-03-09_1-1-de-30-minutos/documento.pdf",
+    "titulo_documento": "1:1 de 30 minutos"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-03-10",
+    "data": "2026-12-11",
+    "tema": "A taxa da maquininha",
+    "formato": "imagem",
+    "texto": "Você sabe quanto a maquininha leva do seu lucro?\n\n4% parece pouco quando você olha para o preço. Mas a taxa não sai do preço: sai do seu lucro.\n\nSe a sua margem é pequena, a taxa pesa muito. Vale comparar maquininhas, negociar a taxa conforme o volume e incentivar o Pix ou o débito quando fizer sentido.\n\nE se você parcela sem juros, a conta piora: parcelado costuma ter taxa maior.",
+    "hashtags": [
+      "#empreendedorismo",
+      "#maquininha",
+      "#lucro"
+    ],
+    "hora": "21:00",
+    "etapa": "topo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-03-10_a-taxa-da-maquininha/imagem.jpg",
+    "alt": "Você sabe quanto a maquininha leva do seu lucro?"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-04-01",
+    "data": "2026-12-12",
+    "tema": "3 posts que vendem no Instagram",
+    "formato": "documento",
+    "texto": "O Instagram do seu negócio tem seguidores, mas não vende?\nFaltam estes 3 conteúdos:\n\nMuitos perfis de pequenos negócios só postam foto bonita do produto. O seguidor gosta, curte e não compra, porque não sabe o preço, não viu ninguém usando e não sabe como pedir.\n\nUm calendário simples já ajuda: um post de prova, um de bastidor e um de oferta por semana. E link do WhatsApp na bio.\n\nQual dos três falta no seu perfil?",
+    "hashtags": [
+      "#empreendedorismo",
+      "#instagramparanegocios",
+      "#marketingdigital"
+    ],
+    "hora": "07:00",
+    "etapa": "topo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-04-01_3-posts-que-vendem-no-instagram/documento.pdf",
+    "titulo_documento": "3 posts que vendem no Instagram"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-04-02",
+    "data": "2026-12-12",
+    "tema": "Reconhecimento que funciona",
+    "formato": "imagem",
+    "texto": "Reconhecer não precisa custar caro.\nPrecisa ser específico e frequente.\n\nQuem só ouve o líder quando erra aprende a não arriscar. Reconhecimento é a forma mais barata de mostrar o que a empresa quer ver repetido.\n\n“Bom trabalho” é genérico. “Você resolveu a reclamação do cliente sem precisar me chamar, e ele saiu satisfeito” é específico, e ensina a equipe inteira.\n\nQuando foi a última vez que você elogiou alguém da equipe?",
+    "hashtags": [
+      "#gestaoempresarial",
+      "#culturaorganizacional",
+      "#lideranca"
+    ],
+    "hora": "08:30",
+    "etapa": "meio",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-04-02_reconhecimento-que-funciona/imagem.jpg",
+    "alt": "Reconhecer não precisa custar caro. Precisa ser específico e frequente."
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-04-03",
+    "data": "2026-12-12",
+    "tema": "GMROI: o retorno do estoque",
+    "formato": "documento",
+    "texto": "Qual categoria dá mais retorno para cada real parado em estoque?\n\nMargem alta não basta: se o produto fica meses parado, o dinheiro investido nele rende pouco. O GMROI junta margem e giro num número só.\n\nCategorias com GMROI baixo são candidatas a reduzir o estoque, rever o mix ou renegociar o preço de compra. As de GMROI alto merecem mais espaço e nunca podem faltar.\n\nVocê já calculou o GMROI das suas categorias?",
+    "hashtags": [
+      "#gestaofinanceira",
+      "#gestaodeestoque",
+      "#varejo"
+    ],
+    "hora": "10:00",
+    "etapa": "fundo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-04-03_gmroi-o-retorno-do-estoque/documento.pdf",
+    "titulo_documento": "GMROI: o retorno do estoque"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-04-04",
+    "data": "2026-12-12",
+    "tema": "Cliente pediu desconto",
+    "formato": "imagem",
+    "texto": "Cliente pediu desconto?\nEm vez de baixar o preço, troque por algo:\n\nDar desconto sem pedir nada em troca ensina o cliente a sempre pedir desconto.\n\nA saída é negociar: o cliente ganha algo e você também. Recebe antes, vende mais unidades, ou garante a próxima compra. E, quando possível, prefira um brinde que custa pouco para você e vale bastante para o cliente.\n\nQual dessas você mais usa?",
+    "hashtags": [
+      "#empreendedorismo",
+      "#negociacao",
+      "#vendas"
+    ],
+    "hora": "11:30",
+    "etapa": "topo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-04-04_cliente-pediu-desconto/imagem.jpg",
+    "alt": "Cliente pediu desconto? Em vez de baixar o preço, troque por algo:"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-04-05",
+    "data": "2026-12-12",
+    "tema": "Sinal de 50% nas encomendas",
+    "formato": "imagem",
+    "texto": "Trabalha sob encomenda e já levou calote?\nRegra simples: sinal antes de começar.\n\nQuem trabalha com encomenda costuma ter medo de pedir sinal e perder o cliente. Na prática, cliente sério entende, e quem desiste por causa do sinal provavelmente desistiria depois.\n\nDeixe a regra escrita no orçamento, igual para todo mundo. Fica profissional e evita conversa constrangedora.\n\nVocê já pede sinal nas suas encomendas?",
+    "hashtags": [
+      "#empreendedorismo",
+      "#encomendas",
+      "#confeitaria"
+    ],
+    "hora": "12:30",
+    "etapa": "topo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-04-05_sinal-de-50-nas-encomendas/imagem.jpg",
+    "alt": "Trabalha sob encomenda e já levou calote? Regra simples: sinal antes de começar."
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-04-06",
+    "data": "2026-12-12",
+    "tema": "Régua de cobrança",
+    "formato": "documento",
+    "texto": "Inadimplência alta quase sempre é falta de rotina de cobrança.\n\nMuita empresa só cobra quando lembra, e lembra tarde. Quanto mais tempo passa, menor a chance de receber.\n\nUma régua fixa tira a emoção da cobrança: todo cliente recebe as mesmas mensagens, nos mesmos prazos. O lembrete antes do vencimento, sozinho, já reduz bastante o atraso.\n\nComo funciona a cobrança na sua empresa?",
+    "hashtags": [
+      "#gestaoempresarial",
+      "#cobranca",
+      "#financas"
+    ],
+    "hora": "14:00",
+    "etapa": "meio",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-04-06_regua-de-cobranca/documento.pdf",
+    "titulo_documento": "Régua de cobrança"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-04-07",
+    "data": "2026-12-12",
+    "tema": "Fechamento mensal em 7 passos",
+    "formato": "documento",
+    "texto": "Fechamento mensal em 7 passos.\nAté o dia 10 de cada mês.\n\nSem fechamento mensal, a empresa descobre os problemas com meses de atraso. Com ele, o dono sabe até o dia 10 como foi o mês anterior e o que precisa mudar.\n\nA ordem importa: primeiro garantir que os números estão certos (conciliação, cartões, despesas, estoque), depois analisar e, por fim, decidir.\n\nAté que dia você fecha o seu mês?",
+    "hashtags": [
+      "#gestaofinanceira",
+      "#controladoria",
+      "#dre"
+    ],
+    "hora": "16:00",
+    "etapa": "fundo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-04-07_fechamento-mensal-em-7-passos/documento.pdf",
+    "titulo_documento": "Fechamento mensal em 7 passos"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-04-08",
+    "data": "2026-12-12",
+    "tema": "Quanto ganha quem faz social media",
+    "formato": "documento",
+    "texto": "Quanto ganha quem cuida do Instagram de pequenos negócios?\n\nGestão de redes sociais é um dos serviços mais procurados por pequenos negócios, e um dos que mais tem gente cobrando pouco demais.\n\nAntes de definir preço, conte as horas: criação, gravação, legenda, reunião, ajustes. Depois veja quanto sobra por hora. É comum descobrir que o pacote “barato” paga menos que um emprego.\n\nConta de exemplo, não promessa de ganho.",
+    "hashtags": [
+      "#empreendedorismo",
+      "#socialmedia",
+      "#freelancer"
+    ],
+    "hora": "18:00",
+    "etapa": "topo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-04-08_quanto-ganha-quem-faz-social-media/documento.pdf",
+    "titulo_documento": "Quanto ganha quem faz social media"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-04-09",
+    "data": "2026-12-12",
+    "tema": "Parcerias locais",
+    "formato": "documento",
+    "texto": "Um canal de aquisição quase de graça:\nparceria com negócios que atendem o mesmo cliente que você.\n\nSeu cliente compra de outros negócios que não competem com você. Esses negócios têm a confiança do mesmo público que você quer alcançar.\n\nA parceria mais simples é a troca de indicação, com um cupom para rastrear quem veio por quem. Não custa nada para começar e cria uma rede de negócios que se ajudam.\n\nCom quem a sua empresa poderia fazer parceria?",
+    "hashtags": [
+      "#gestaoempresarial",
+      "#marketinglocal",
+      "#vendas"
+    ],
+    "hora": "19:30",
+    "etapa": "meio",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-04-09_parcerias-locais/documento.pdf",
+    "titulo_documento": "Parcerias locais"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-04-10",
+    "data": "2026-12-12",
+    "tema": "Ideia x execução",
+    "formato": "imagem",
+    "texto": "Ideia boa todo mundo tem.\nO que separa quem tem uma empresa de quem só tem uma ideia:\n\nNinguém vai pagar pela sua ideia. As pessoas pagam pelo que você entrega, todos os dias, do mesmo jeito.\n\nO que faz um negócio dar certo costuma ser chato: vender, entregar, anotar os números, corrigir o que não funcionou e repetir. Quem aguenta a repetição tem muita vantagem sobre quem fica esperando a ideia perfeita.\n\nConcorda?",
+    "hashtags": [
+      "#empreendedorismo",
+      "#execucao",
+      "#mentalidade"
+    ],
+    "hora": "21:00",
+    "etapa": "topo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-04-10_ideia-x-execucao/imagem.jpg",
+    "alt": "Ideia boa todo mundo tem. O que separa quem tem uma empresa de quem só tem uma ideia:"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-05-01",
+    "data": "2026-12-13",
+    "tema": "Estourou o limite do MEI",
+    "formato": "documento",
+    "texto": "Seu MEI está perto de passar de R$ 81 mil no ano?\n\nO limite do MEI em 2026 continua em R$ 81 mil por ano. Existem projetos para aumentar esse teto, mas, até aqui, nada mudou.\n\nQuem está perto do limite tem duas opções: segurar as vendas (quase nunca é boa ideia) ou planejar a mudança para ME com antecedência, escolhendo o regime com um contador.\n\nSalve e confira quanto você já faturou em 2026.",
+    "hashtags": [
+      "#empreendedorismo",
+      "#limitemei",
+      "#contabilidade"
+    ],
+    "hora": "07:00",
+    "etapa": "topo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-05-01_estourou-o-limite-do-mei/documento.pdf",
+    "titulo_documento": "Estourou o limite do MEI"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-05-02",
+    "data": "2026-12-13",
+    "tema": "Reunião diária de 10 minutos",
+    "formato": "imagem",
+    "texto": "Reunião longa que ninguém aguenta?\nTroque por 10 minutos em pé, todo dia.\n\nReunião diária curta alinha a equipe sem roubar a manhã. O segredo é a disciplina: mesma hora, em pé, três perguntas, dez minutos.\n\nO terceiro item é o mais importante: é ali que o líder descobre o que está travando o trabalho e pode resolver antes que vire atraso.\n\nSua equipe faz alguma reunião de alinhamento?",
+    "hashtags": [
+      "#gestaoempresarial",
+      "#gestaodeequipes",
+      "#produtividade"
+    ],
+    "hora": "08:30",
+    "etapa": "meio",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-05-02_reuniao-diaria-de-10-minutos/imagem.jpg",
+    "alt": "Reunião longa que ninguém aguenta? Troque por 10 minutos em pé, todo dia."
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-05-03",
+    "data": "2026-12-13",
+    "tema": "Margem de contribuição por produto",
+    "formato": "imagem",
+    "texto": "Nem todo produto que vende muito dá lucro.\nCalcule a margem de contribuição de cada um:\n\nA margem de contribuição mostra quanto cada produto deixa para pagar a estrutura e gerar lucro. Ordenando os produtos por ela (em reais vezes a quantidade vendida), você descobre quem sustenta a empresa.\n\nCom essa lista, as decisões ficam claras: destacar na vitrine e no anúncio quem tem margem boa, revisar preço ou custo de quem tem margem baixa e questionar quem tem margem baixa e vende pouco.\n\nVocê sabe qual produto mais contribui para o seu lucro?",
+    "hashtags": [
+      "#gestaofinanceira",
+      "#precificacao",
+      "#mix"
+    ],
+    "hora": "10:00",
+    "etapa": "fundo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-05-03_margem-de-contribuicao-por-produto/imagem.jpg",
+    "alt": "Nem todo produto que vende muito dá lucro. Calcule a margem de contribuição de cada um:"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-05-04",
+    "data": "2026-12-13",
+    "tema": "Empreender sem largar o emprego",
+    "formato": "imagem",
+    "texto": "Dá para começar um negócio sem largar o emprego.\nQuanto tempo isso exige por semana?\n\nComeçar em paralelo é mais lento, mas muito mais seguro: o salário paga as contas enquanto o negócio aprende a vender.\n\nO segredo é proteger essas horas na agenda como se fossem um compromisso de trabalho, e usá-las para o que gera venda: falar com clientes, produzir e entregar. Logo, identidade visual e site podem esperar.\n\nQuantas horas por semana você consegue reservar?",
+    "hashtags": [
+      "#empreendedorismo",
+      "#rendaextra",
+      "#sairdoclt"
+    ],
+    "hora": "11:30",
+    "etapa": "topo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-05-04_empreender-sem-largar-o-emprego/imagem.jpg",
+    "alt": "Dá para começar um negócio sem largar o emprego. Quanto tempo isso exige por semana?"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-05-05",
+    "data": "2026-12-13",
+    "tema": "Antes de escolher o nome do negócio",
+    "formato": "documento",
+    "texto": "Antes de imprimir cartão e criar o @, confira 3 coisas:\n\nTrocar de nome depois que o negócio cresceu custa caro: fachada, embalagem, perfil, clientes que te conheciam pelo nome antigo.\n\nA pesquisa no INPI é gratuita e leva poucos minutos. O registro tem custo, mas é o que protege a marca que você está construindo.\n\nJá pesquisou o nome do seu?",
+    "hashtags": [
+      "#empreendedorismo",
+      "#marca",
+      "#inpi"
+    ],
+    "hora": "12:30",
+    "etapa": "topo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-05-05_antes-de-escolher-o-nome-do-negocio/documento.pdf",
+    "titulo_documento": "Antes de escolher o nome do negócio"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-05-06",
+    "data": "2026-12-13",
+    "tema": "Onboarding da primeira semana",
+    "formato": "documento",
+    "texto": "A primeira semana define se o funcionário novo fica.\n\nEm empresa pequena, o funcionário novo costuma ser jogado direto no trabalho porque “não tem tempo para treinar”. O resultado é erro, retrabalho e, muitas vezes, saída nos primeiros meses.\n\nUma semana planejada não exige muito: um roteiro, alguém experiente para acompanhar e conversas curtas de feedback. Escreva o roteiro uma vez e use para todas as contratações.\n\nComo foi a sua primeira semana no último emprego?",
+    "hashtags": [
+      "#gestaoempresarial",
+      "#gestaodepessoas",
+      "#rh"
+    ],
+    "hora": "14:00",
+    "etapa": "meio",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-05-06_onboarding-da-primeira-semana/documento.pdf",
+    "titulo_documento": "Onboarding da primeira semana"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-05-07",
+    "data": "2026-12-13",
+    "tema": "Markup divisor",
+    "formato": "documento",
+    "texto": "Formar preço com markup “somando porcentagem” dá prejuízo.\nUse o markup divisor:\n\nOs impostos, as taxas e a comissão incidem sobre o preço de venda, não sobre o custo. Por isso somar porcentagem ao custo não fecha a conta.\n\nO markup divisor resolve: você define quanto de cada R$ 100 vendidos vai para cada destino e divide o custo pelo que sobra. No exemplo, o preço correto é R$ 80, e não os R$ 60 que o cálculo intuitivo daria.\n\nSalve e refaça o preço do seu produto mais vendido.",
+    "hashtags": [
+      "#gestaofinanceira",
+      "#markup",
+      "#formacaodepreco"
+    ],
+    "hora": "16:00",
+    "etapa": "fundo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-05-07_markup-divisor/documento.pdf",
+    "titulo_documento": "Markup divisor"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-05-08",
+    "data": "2026-12-13",
+    "tema": "Mito: liberdade de horário",
+    "formato": "texto",
+    "texto": "Mito: “quando eu tiver a minha empresa, vou ter liberdade de horário”.\nNo começo é o contrário: você é vendedor, operador, financeiro e atendimento.\nA liberdade vem depois, com processos e pessoas. E ela precisa ser construída.\n\nTer a própria empresa dá liberdade para decidir. Liberdade de tempo é outra coisa, e quase nunca vem no começo.\n\nNos primeiros anos, o dono costuma trabalhar mais do que trabalhava no emprego. O tempo livre aparece quando o negócio deixa de depender de você em cada tarefa, e isso exige processo, equipe e números organizados.\n\nVale a pena? Para muita gente, sim. Mas vale entrar sabendo.",
+    "hashtags": [
+      "#empreendedorismo",
+      "#mitosdoempreendedorismo",
+      "#rotina"
+    ],
+    "hora": "18:00",
+    "etapa": "topo"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-05-09",
+    "data": "2026-12-13",
+    "tema": "Conciliação bancária semanal",
+    "formato": "documento",
+    "texto": "Conciliação bancária: 20 minutos por semana que evitam muito problema.\n\nConciliar é conferir se o que está no seu controle financeiro é o mesmo que aconteceu no banco. Parece burocrático, mas é onde aparecem os erros e os vazamentos.\n\nFeita toda semana, leva pouco tempo e mantém os números confiáveis. Sem ela, qualquer relatório que você olhar pode estar errado.\n\nAlguém concilia o banco na sua empresa?",
+    "hashtags": [
+      "#gestaoempresarial",
+      "#controladoria",
+      "#financas"
+    ],
+    "hora": "19:30",
+    "etapa": "meio",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-05-09_conciliacao-bancaria-semanal/documento.pdf",
+    "titulo_documento": "Conciliação bancária semanal"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-05-10",
+    "data": "2026-12-13",
+    "tema": "Perfil da Empresa no Google",
+    "formato": "documento",
+    "texto": "Grátis e traz cliente: o Perfil da Empresa no Google.\n\nPara negócio local (salão, oficina, restaurante, clínica, loja de bairro), o Perfil da Empresa no Google costuma ser a vitrine mais barata que existe.\n\nAs avaliações pesam muito: elas ajudam você a aparecer e convencem quem está escolhendo. Por isso, crie o hábito de pedir a avaliação logo depois de um atendimento bom, mandando o link direto.\n\nSeu negócio já aparece no Google?",
+    "hashtags": [
+      "#empreendedorismo",
+      "#googlemeunegocio",
+      "#negociolocal"
+    ],
+    "hora": "21:00",
+    "etapa": "topo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-05-10_perfil-da-empresa-no-google/documento.pdf",
+    "titulo_documento": "Perfil da Empresa no Google"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-06-01",
+    "data": "2026-12-14",
+    "tema": "Meta de vendas de trás para frente",
+    "formato": "imagem",
+    "texto": "Quantas vendas você precisa fazer por dia?\n\n“Quero vender mais” não é meta. Meta é um número que você consegue acompanhar no fim de cada dia.\n\nComece pelo lucro que você precisa, divida pelo lucro de cada venda e depois pelos dias de trabalho. Se 8 vendas por dia parecer impossível, você tem três caminhos: aumentar o lucro por venda, vender mais caro por pedido ou aceitar um prazo maior.\n\nFaz a sua conta e comenta o resultado.",
+    "hashtags": [
+      "#empreendedorismo",
+      "#metas",
+      "#vendas"
+    ],
+    "hora": "07:00",
+    "etapa": "topo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-06-01_meta-de-vendas-de-tras-para-frente/imagem.jpg",
+    "alt": "Quantas vendas você precisa fazer por dia?"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-06-02",
+    "data": "2026-12-14",
+    "tema": "Funil de vendas da PME",
+    "formato": "documento",
+    "texto": "Onde a sua empresa perde vendas?\nO funil mostra:\n\nSem funil, a empresa só enxerga o fim: vendeu pouco. Com funil, enxerga onde travou: pouco contato, orçamento que não avança ou negociação que não fecha.\n\nCada problema tem uma solução diferente. Falta de contato pede mais divulgação. Orçamento parado pede follow-up. Negociação que não fecha pode ser preço, prazo ou argumento.\n\nVocê sabe a sua taxa de conversão?",
+    "hashtags": [
+      "#gestaoempresarial",
+      "#vendas",
+      "#conversao"
+    ],
+    "hora": "08:30",
+    "etapa": "meio",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-06-02_funil-de-vendas-da-pme/documento.pdf",
+    "titulo_documento": "Funil de vendas da PME"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-06-03",
+    "data": "2026-12-14",
+    "tema": "Cobertura de estoque e ponto de pedido",
+    "formato": "documento",
+    "texto": "Quantos dias o seu estoque dura?\n\nCom dois números simples (estoque atual e venda média diária), você sabe quantos dias o produto dura e quando pedir de novo.\n\nDefina uma cobertura-alvo por categoria: produtos que nunca podem faltar ficam com mais dias; produtos de giro lento, com menos. E revise a venda média todo mês, porque ela muda com a estação.\n\nSua empresa compra por ponto de pedido ou “quando acaba”?",
+    "hashtags": [
+      "#gestaofinanceira",
+      "#compras",
+      "#varejo"
+    ],
+    "hora": "10:00",
+    "etapa": "fundo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-06-03_cobertura-de-estoque-e-ponto-de-pedido/documento.pdf",
+    "titulo_documento": "Cobertura de estoque e ponto de pedido"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-06-04",
+    "data": "2026-12-14",
+    "tema": "Quanto sobra com manicure em casa",
+    "formato": "documento",
+    "texto": "Quanto sobra atendendo manicure em casa?\n\nConta de exemplo, não promessa de ganho. Preço e volume mudam muito de cidade para cidade.\n\nEm serviço, o que separa um mês bom de um mês ruim quase sempre é a agenda. Cliente fixo com horário marcado, pacote mensal e lembrete no WhatsApp diminuem buracos na agenda e deixam a renda mais previsível.\n\nTrabalha com serviço? Comenta o que mais ajuda a manter a agenda cheia.",
+    "hashtags": [
+      "#empreendedorismo",
+      "#manicure",
+      "#beleza"
+    ],
+    "hora": "11:30",
+    "etapa": "topo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-06-04_quanto-sobra-com-manicure-em-casa/documento.pdf",
+    "titulo_documento": "Quanto sobra com manicure em casa"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-06-05",
+    "data": "2026-12-14",
+    "tema": "WhatsApp Business: 3 recursos",
+    "formato": "imagem",
+    "texto": "Você vende pelo WhatsApp?\nAtive estes 3 recursos (são grátis):\n\nMuito negócio pequeno vende quase tudo pelo WhatsApp e usa o aplicativo comum, sem organização nenhuma.\n\nO catálogo evita mandar foto por foto. As respostas rápidas economizam tempo nas mesmas perguntas (preço, prazo, entrega). E as etiquetas mostram quem pediu orçamento e não fechou, que é a lista perfeita para fazer contato de novo.\n\nVocê já usa algum desses?",
+    "hashtags": [
+      "#empreendedorismo",
+      "#whatsappbusiness",
+      "#atendimento"
+    ],
+    "hora": "12:30",
+    "etapa": "topo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-06-05_whatsapp-business-3-recursos/imagem.jpg",
+    "alt": "Você vende pelo WhatsApp? Ative estes 3 recursos (são grátis):"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-06-06",
+    "data": "2026-12-14",
+    "tema": "Delegação em 5 níveis",
+    "formato": "documento",
+    "texto": "Delegar não é tudo ou nada.\nExistem níveis:\n\nBoa parte da frustração com delegação vem de níveis diferentes na cabeça de cada um: o líder esperava ser consultado, a pessoa achou que podia decidir.\n\nDiga qual é o nível ao passar a tarefa. Com o tempo, à medida que a pessoa acerta, suba um nível. É assim que se desenvolve autonomia sem perder o controle.\n\nEm qual nível você costuma delegar?",
+    "hashtags": [
+      "#gestaoempresarial",
+      "#lideranca",
+      "#gestaodeequipes"
+    ],
+    "hora": "14:00",
+    "etapa": "meio",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-06-06_delegacao-em-5-niveis/documento.pdf",
+    "titulo_documento": "Delegação em 5 níveis"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-06-07",
+    "data": "2026-12-14",
+    "tema": "Necessidade de capital de giro (NCG)",
+    "formato": "documento",
+    "texto": "Quanto dinheiro a sua operação prende?\nCalcule a NCG:\n\nA NCG é o dinheiro que fica “preso” no ciclo da operação: no cliente que ainda vai pagar e no estoque que ainda vai vender, descontado o que os fornecedores financiam.\n\nSe a NCG cresce mais rápido que o lucro, a empresa precisa de cada vez mais crédito para operar. É o que explica empresas lucrativas sempre apertadas.\n\nVocê sabe a NCG da sua empresa?",
+    "hashtags": [
+      "#gestaofinanceira",
+      "#ncg",
+      "#financas"
+    ],
+    "hora": "16:00",
+    "etapa": "fundo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-06-07_necessidade-de-capital-de-giro-ncg/documento.pdf",
+    "titulo_documento": "Necessidade de capital de giro (NCG)"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-06-08",
+    "data": "2026-12-14",
+    "tema": "Quando vender mais piora tudo",
+    "formato": "documento",
+    "texto": "“Se eu vender mais, meus problemas acabam.”\nNem sempre.\n\nVender mais só resolve quando o problema é falta de venda. Quando o problema é preço errado ou falta de caixa, vender mais piora.\n\nAntes de investir em anúncio ou dar desconto para crescer, faça a conta de uma venda com todos os custos. Se ela fecha positiva, acelere. Se fecha negativa, conserte o preço primeiro.\n\nJá fez essa conta no seu negócio?",
+    "hashtags": [
+      "#empreendedorismo",
+      "#lucro",
+      "#precificacao"
+    ],
+    "hora": "18:00",
+    "etapa": "topo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-06-08_quando-vender-mais-piora-tudo/documento.pdf",
+    "titulo_documento": "Quando vender mais piora tudo"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-06-09",
+    "data": "2026-12-14",
+    "tema": "Valores que viram comportamento",
+    "formato": "imagem",
+    "texto": "Valor que não vira comportamento é só uma palavra bonita.\n\n“Foco no cliente” está escrito em quase toda empresa. O que diferencia é transformar isso em algo que dá para ver e cobrar.\n\nPara cada valor, escreva um ou dois comportamentos concretos. Use nas contratações, nos feedbacks e nas promoções. Aí sim o valor vira cultura.\n\nQual valor da sua empresa ainda está só no cartaz?",
+    "hashtags": [
+      "#gestaoempresarial",
+      "#culturaorganizacional",
+      "#lideranca"
+    ],
+    "hora": "19:30",
+    "etapa": "meio",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-06-09_valores-que-viram-comportamento/imagem.jpg",
+    "alt": "Valor que não vira comportamento é só uma palavra bonita."
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-06-10",
+    "data": "2026-12-14",
+    "tema": "Hora de contratar o primeiro funcionário",
+    "formato": "imagem",
+    "texto": "Sinais de que é hora de contratar o primeiro funcionário:\n\nContratar cedo demais aperta o caixa. Contratar tarde demais trava o crescimento e esgota o dono.\n\nO ponto certo costuma ser quando existe trabalho recorrente que você já sabe fazer e consegue ensinar, e o lucro aguenta o custo total (salário, encargos, benefícios e provisões). Lembre: o MEI pode ter no máximo 1 funcionário.\n\nEm qual desses sinais você está?",
+    "hashtags": [
+      "#empreendedorismo",
+      "#contratacao",
+      "#primeirofuncionario"
+    ],
+    "hora": "21:00",
+    "etapa": "topo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-06-10_hora-de-contratar-o-primeiro-funcionario/imagem.jpg",
+    "alt": "Sinais de que é hora de contratar o primeiro funcionário:"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-07-01",
+    "data": "2026-12-15",
+    "tema": "Revenda x produção própria",
+    "formato": "documento",
+    "texto": "Revender ou fabricar o próprio produto?\n\nNão existe resposta certa para todo mundo. Revenda é ótima para aprender rápido o que o cliente compra, com pouco risco de produção. Produção própria dá mais margem e diferencial, mas exige teste, padrão e tempo.\n\nMuita marca que hoje fabrica começou revendendo e usou os dados de venda para decidir o que produzir.\n\nVocê revende, produz ou faz os dois?",
+    "hashtags": [
+      "#empreendedorismo",
+      "#revenda",
+      "#modelodenegocio"
+    ],
+    "hora": "07:00",
+    "etapa": "topo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-07-01_revenda-x-producao-propria/documento.pdf",
+    "titulo_documento": "Revenda x produção própria"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-07-02",
+    "data": "2026-12-15",
+    "tema": "Centro de custos simples",
+    "formato": "documento",
+    "texto": "Você sabe quanto custa cada área da sua empresa?\n\nSem separar as despesas por área, tudo vira “custo da empresa”, e ninguém é responsável por nada.\n\nCom poucos centros de custo, você passa a perguntar quanto cada área consome, se o gasto está crescendo e se ele traz retorno. E cada gestor passa a cuidar do seu pedaço.\n\nSua empresa separa as despesas por área?",
+    "hashtags": [
+      "#gestaoempresarial",
+      "#controladoria",
+      "#custos"
+    ],
+    "hora": "08:30",
+    "etapa": "meio",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-07-02_centro-de-custos-simples/documento.pdf",
+    "titulo_documento": "Centro de custos simples"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-07-03",
+    "data": "2026-12-15",
+    "tema": "Quanto custa antecipar recebíveis",
+    "formato": "imagem",
+    "texto": "Antecipar o cartão parece barato.\nAté você ver o custo no ano.\n\nA antecipação de recebíveis é prática e rápida, por isso vira hábito. Mas é crédito, e caro: 2% ao mês, composto, passa de 26% ao ano.\n\nAntes de antecipar todo mês, veja se dá para reduzir o prazo de parcelamento, oferecer desconto no Pix ou à vista (que pode custar menos que a antecipação) ou negociar outra linha de capital de giro.\n\nQuanto a sua empresa paga de antecipação por ano?",
+    "hashtags": [
+      "#gestaofinanceira",
+      "#capitaldegiro",
+      "#financas"
+    ],
+    "hora": "10:00",
+    "etapa": "fundo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-07-03_quanto-custa-antecipar-recebiveis/imagem.jpg",
+    "alt": "Antecipar o cartão parece barato. Até você ver o custo no ano."
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-07-04",
+    "data": "2026-12-15",
+    "tema": "Avaliação vende por você",
+    "formato": "texto",
+    "texto": "5 avaliações reais vendem mais que 50 posts.\nPeça logo depois da entrega, quando o cliente está satisfeito.\nMande o link direto. Quanto menos cliques, mais avaliações.\n\nAntes de comprar de quem não conhece, quase todo mundo procura o que outros clientes disseram.\n\nAvaliação não aparece sozinha: precisa ser pedida, no momento certo e de um jeito fácil. Uma mensagem curta com o link direto, enviada logo depois de um elogio, costuma funcionar bem melhor que pedir dias depois.\n\nVocê costuma pedir avaliação para os seus clientes?",
+    "hashtags": [
+      "#empreendedorismo",
+      "#provasocial",
+      "#avaliacoes"
+    ],
+    "hora": "11:30",
+    "etapa": "topo"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-07-05",
+    "data": "2026-12-15",
+    "tema": "Follow-up em 3 mensagens",
+    "formato": "documento",
+    "texto": "Mandou orçamento e o cliente sumiu?\n\nOrçamento enviado e esquecido é uma das maiores perdas de venda em pequenos negócios.\n\nO cliente pediu preço para você e provavelmente para outras empresas. Quem responde com educação, sem pressionar e trazendo algo útil, costuma ser lembrado na hora da decisão.\n\nSalve as 3 mensagens e adapte para o seu negócio.",
+    "hashtags": [
+      "#empreendedorismo",
+      "#followup",
+      "#vendas"
+    ],
+    "hora": "12:30",
+    "etapa": "topo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-07-05_follow-up-em-3-mensagens/documento.pdf",
+    "titulo_documento": "Follow-up em 3 mensagens"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-07-06",
+    "data": "2026-12-15",
+    "tema": "CAC por canal",
+    "formato": "documento",
+    "texto": "Qual canal traz cliente mais barato?\nCalcule o CAC de cada um:\n\nOlhar o custo de aquisição da empresa como um todo esconde a diferença entre os canais. Um canal pode trazer cliente a R$ 25 e outro a R$ 140.\n\nOs números deste post são de exemplo. Para calcular os seus, você precisa saber de onde veio cada cliente novo, então pergunte e anote em toda venda.\n\nQual é o seu canal mais barato?",
+    "hashtags": [
+      "#gestaoempresarial",
+      "#marketing",
+      "#vendas"
+    ],
+    "hora": "14:00",
+    "etapa": "meio",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-07-06_cac-por-canal/documento.pdf",
+    "titulo_documento": "CAC por canal"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-07-07",
+    "data": "2026-12-15",
+    "tema": "Vendas por metro quadrado",
+    "formato": "documento",
+    "texto": "Sua loja aproveita o espaço que paga?\n\nO aluguel é cobrado por metro quadrado. Faz sentido medir quanto cada metro vende.\n\nComparando lojas ou setores pela venda por m² (e, melhor ainda, pela margem por m²), você descobre onde o espaço está mal usado. Muitas vezes, mudar a exposição aumenta a venda sem aumentar o aluguel.\n\nVocê já mediu a venda por m² dos setores da sua loja?",
+    "hashtags": [
+      "#gestaofinanceira",
+      "#layout",
+      "#indicadores"
+    ],
+    "hora": "16:00",
+    "etapa": "fundo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-07-07_vendas-por-metro-quadrado/documento.pdf",
+    "titulo_documento": "Vendas por metro quadrado"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-07-08",
+    "data": "2026-12-15",
+    "tema": "Datas comerciais de 2027",
+    "formato": "imagem",
+    "texto": "As datas que mais vendem no varejo em 2027.\nComece a se preparar 45 dias antes:\n\nQuem começa a preparar a data uma semana antes compete por preço. Quem começa 45 dias antes tem tempo de comprar melhor, montar kits, produzir conteúdo e avisar os clientes.\n\nColoque essas datas na agenda agora e marque um lembrete 45 dias antes de cada uma.\n\nSalve para não esquecer.",
+    "hashtags": [
+      "#empreendedorismo",
+      "#datascomerciais",
+      "#varejo"
+    ],
+    "hora": "18:00",
+    "etapa": "topo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-07-08_datas-comerciais-de-2027/imagem.jpg",
+    "alt": "As datas que mais vendem no varejo em 2027. Comece a se preparar 45 dias antes:"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-07-09",
+    "data": "2026-12-15",
+    "tema": "O melhor vendedor como líder",
+    "formato": "documento",
+    "texto": "Promover o melhor vendedor a gerente é um dos erros mais comuns.\n\nÉ natural querer recompensar quem mais vende com um cargo de liderança. Mas a habilidade que fez a pessoa vender muito nem sempre é a que faz um time vender.\n\nCrie caminhos de crescimento diferentes: um para quem quer liderar e outro, com remuneração e reconhecimento, para quem quer ser o especialista em vendas.\n\nJá viu isso acontecer?",
+    "hashtags": [
+      "#gestaoempresarial",
+      "#promocao",
+      "#vendas"
+    ],
+    "hora": "19:30",
+    "etapa": "meio",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-07-09_o-melhor-vendedor-como-lider/documento.pdf",
+    "titulo_documento": "O melhor vendedor como líder"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-07-10",
+    "data": "2026-12-15",
+    "tema": "Contrato de serviço: 5 cláusulas",
+    "formato": "documento",
+    "texto": "Presta serviço sem contrato?\nEstas 5 cláusulas evitam a maior parte das dores de cabeça:\n\nA maioria dos conflitos com cliente vem de expectativas diferentes: ele achava que estava incluído, você achava que não.\n\nUm contrato simples (ou até uma proposta bem escrita, aceita por mensagem) resolve isso. Para contratos maiores, vale revisar com um advogado.\n\nSalve como checklist para o seu próximo orçamento.",
+    "hashtags": [
+      "#empreendedorismo",
+      "#contrato",
+      "#servicos"
+    ],
+    "hora": "21:00",
+    "etapa": "topo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-07-10_contrato-de-servico-5-clausulas/documento.pdf",
+    "titulo_documento": "Contrato de serviço: 5 cláusulas"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-08-01",
+    "data": "2026-12-16",
+    "tema": "15 minutos por dia com os números",
+    "formato": "imagem",
+    "texto": "15 minutos por dia que mudam um negócio:\n\nNinguém precisa virar contador para cuidar do próprio negócio. Precisa de constância.\n\nQuinze minutos por dia olhando vendas, caixa e contas a vencer evitam a maior parte dos sustos: o boleto esquecido, o mês que parecia bom e não foi, o cliente que não pagou.\n\nQue horário funciona para você?",
+    "hashtags": [
+      "#empreendedorismo",
+      "#controlefinanceiro",
+      "#rotina"
+    ],
+    "hora": "07:00",
+    "etapa": "topo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-08-01_15-minutos-por-dia-com-os-numeros/imagem.jpg",
+    "alt": "15 minutos por dia que mudam um negócio:"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-08-02",
+    "data": "2026-12-16",
+    "tema": "Quanto custa perder um funcionário",
+    "formato": "imagem",
+    "texto": "Quanto custa perder um funcionário?\nMais do que a rescisão.\n\nRotatividade alta parece um problema de RH, mas é um problema de dinheiro. Cada saída custa a rescisão, o tempo para contratar, o treinamento e os meses em que o novo funcionário ainda está aprendendo.\n\nAntes de achar que reter custa caro, faça a conta de quanto custa substituir. Muitas vezes, um ajuste de salário, de escala ou de liderança sai bem mais barato.\n\nQuantas pessoas saíram da sua empresa este ano?",
+    "hashtags": [
+      "#gestaoempresarial",
+      "#gestaodepessoas",
+      "#rh"
+    ],
+    "hora": "08:30",
+    "etapa": "meio",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-08-02_quanto-custa-perder-um-funcionario/imagem.jpg",
+    "alt": "Quanto custa perder um funcionário? Mais do que a rescisão."
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-08-03",
+    "data": "2026-12-16",
+    "tema": "Taxa de conversão da loja física",
+    "formato": "documento",
+    "texto": "Quantos visitantes da sua loja saem comprando?\n\nMuita loja gasta para atrair mais gente e nunca mede quantos dos que já entram saem sem comprar.\n\nUm contador de fluxo na porta (existem modelos simples) e o número de cupons do dia dão a taxa de conversão. Acompanhe por dia da semana e por horário: os vales mostram onde falta gente ou atendimento.\n\nVocê sabe quantas pessoas entram na sua loja por dia?",
+    "hashtags": [
+      "#gestaofinanceira",
+      "#varejo",
+      "#lojafisica"
+    ],
+    "hora": "10:00",
+    "etapa": "fundo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-08-03_taxa-de-conversao-da-loja-fisica/documento.pdf",
+    "titulo_documento": "Taxa de conversão da loja física"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-08-04",
+    "data": "2026-12-16",
+    "tema": "Janeiro: prepare o caixa em dezembro",
+    "formato": "documento",
+    "texto": "Em muitos negócios, janeiro vende menos.\nE as contas continuam chegando.\n\nO erro clássico: dezembro é ótimo, o dono relaxa, e em janeiro falta dinheiro para pagar o fornecedor.\n\nOlhe o seu histórico: quanto você vendeu nos últimos janeiros? Compare com as despesas fixas e separe a diferença ainda em dezembro, numa conta que você não mexe.\n\nSeu negócio sente o janeiro fraco?",
+    "hashtags": [
+      "#empreendedorismo",
+      "#fluxodecaixa",
+      "#planejamento"
+    ],
+    "hora": "11:30",
+    "etapa": "topo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-08-04_janeiro-prepare-o-caixa-em-dezembro/documento.pdf",
+    "titulo_documento": "Janeiro: prepare o caixa em dezembro"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-08-05",
+    "data": "2026-12-16",
+    "tema": "3 vantagens de empreender jovem",
+    "formato": "imagem",
+    "texto": "Começar cedo tem vantagens que quase ninguém conta:\n\nQuem começa cedo erra quando o erro ainda é barato. Vender para os primeiros clientes, precificar, atender uma reclamação: tudo isso é aprendizado que vale para qualquer negócio no futuro.\n\nNão precisa de investimento grande nem de largar os estudos. Um serviço simples, feito com capricho, já ensina muito.\n\nQuantos anos você tinha quando vendeu algo pela primeira vez?",
+    "hashtags": [
+      "#empreendedorismo",
+      "#jovemempreendedor",
+      "#empreenderjovem"
+    ],
+    "hora": "12:30",
+    "etapa": "topo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-08-05_3-vantagens-de-empreender-jovem/imagem.jpg",
+    "alt": "Começar cedo tem vantagens que quase ninguém conta:"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-08-06",
+    "data": "2026-12-16",
+    "tema": "Política de prazo para clientes",
+    "formato": "documento",
+    "texto": "Dar prazo para o cliente é emprestar dinheiro.\nTenha uma política:\n\nEm vendas para empresas, o prazo costuma ser decidido na hora, para fechar o negócio. Depois o caixa sente.\n\nUma política simples e escrita evita isso: limite por cliente, prazo máximo e regra para atraso. E lembre: dinheiro que fica com o cliente tem custo, seja de antecipação, seja de oportunidade.\n\nSua empresa tem política de crédito?",
+    "hashtags": [
+      "#gestaoempresarial",
+      "#capitaldegiro",
+      "#financas"
+    ],
+    "hora": "14:00",
+    "etapa": "meio",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-08-06_politica-de-prazo-para-clientes/documento.pdf",
+    "titulo_documento": "Política de prazo para clientes"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-08-07",
+    "data": "2026-12-16",
+    "tema": "Orçamento x realizado",
+    "formato": "documento",
+    "texto": "Orçamento só serve se for comparado com o realizado.\n\nO orçamento é a referência; o realizado é o que aconteceu. A análise dos desvios é onde a gestão acontece.\n\nNem todo desvio é ruim (vender acima do orçado, por exemplo), mas todo desvio grande precisa de explicação. E a explicação precisa virar ação, senão o mesmo desvio volta no mês seguinte.\n\nSua empresa compara orçado e realizado todo mês?",
+    "hashtags": [
+      "#gestaofinanceira",
+      "#orcamento",
+      "#controladoria"
+    ],
+    "hora": "16:00",
+    "etapa": "fundo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-08-07_orcamento-x-realizado/documento.pdf",
+    "titulo_documento": "Orçamento x realizado"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-08-08",
+    "data": "2026-12-16",
+    "tema": "Quanto investir em anúncio no começo",
+    "formato": "documento",
+    "texto": "Quanto investir em anúncio quando o negócio está começando?\n\nO erro mais comum com anúncio é colocar dinheiro antes de saber se a oferta vende. Aí o anúncio só acelera o prejuízo.\n\nTeste pequeno, meça o custo de cada venda e compare com o lucro de cada venda. Essa comparação diz se vale aumentar o investimento, mudar o anúncio ou mudar a oferta.\n\nJá fez anúncio? Qual foi o resultado?",
+    "hashtags": [
+      "#empreendedorismo",
+      "#trafegopago",
+      "#marketing"
+    ],
+    "hora": "18:00",
+    "etapa": "topo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-08-08_quanto-investir-em-anuncio-no-comeco/documento.pdf",
+    "titulo_documento": "Quanto investir em anúncio no começo"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-08-09",
+    "data": "2026-12-16",
+    "tema": "Prospecção ativa B2B",
+    "formato": "documento",
+    "texto": "Vende para empresas e espera o cliente aparecer?\nProspecção ativa em 4 passos:\n\nEm vendas para empresas, esperar a indicação aparecer deixa o faturamento na mão da sorte. A prospecção ativa coloca o ritmo de vendas na sua mão.\n\nO segredo não é a mensagem perfeita: é a lista bem feita, a abordagem curta e a constância. Meça quantos contatos viram conversa e quantas conversas viram proposta.\n\nSua empresa faz prospecção ativa?",
+    "hashtags": [
+      "#gestaoempresarial",
+      "#vendasb2b",
+      "#vendas"
+    ],
+    "hora": "19:30",
+    "etapa": "meio",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-08-09_prospeccao-ativa-b2b/documento.pdf",
+    "titulo_documento": "Prospecção ativa B2B"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-08-10",
+    "data": "2026-12-16",
+    "tema": "Mito: o contador cuida da gestão",
+    "formato": "imagem",
+    "texto": "Mito: “meu contador cuida da gestão da empresa”.\n\nO contador é essencial: mantém a empresa em dia com impostos e obrigações. Mas ele trabalha olhando para o passado e para a lei.\n\nDecidir preço, controlar o caixa da semana, definir meta e cobrar resultado da equipe é papel de quem gere. Se ninguém faz isso, a empresa fica em dia com a Receita e perdida no resto.\n\nQuem cuida da gestão na sua empresa?",
+    "hashtags": [
+      "#empreendedorismo",
+      "#contador",
+      "#gestao"
+    ],
+    "hora": "21:00",
+    "etapa": "topo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-08-10_mito-o-contador-cuida-da-gestao/imagem.jpg",
+    "alt": "Mito: “meu contador cuida da gestão da empresa”."
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-09-01",
+    "data": "2026-12-17",
+    "tema": "Fotos de produto com o celular",
+    "formato": "documento",
+    "texto": "Sua foto de produto está espantando cliente?\n3 ajustes com o celular:\n\nNa internet, a foto faz o papel da vitrine e da mão do cliente. Se ela não mostra bem o produto, ele vai comprar de quem mostra.\n\nNão precisa de câmera profissional. Uma janela, uma cartolina branca e um pouco de paciência resolvem a maior parte.\n\nSalve e refaça as fotos do seu produto mais vendido.",
+    "hashtags": [
+      "#empreendedorismo",
+      "#fotografiadeproduto",
+      "#lojavirtual"
+    ],
+    "hora": "07:00",
+    "etapa": "topo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-09-01_fotos-de-produto-com-o-celular/documento.pdf",
+    "titulo_documento": "Fotos de produto com o celular"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-09-02",
+    "data": "2026-12-17",
+    "tema": "Urgente x importante",
+    "formato": "imagem",
+    "texto": "O dono que vive apagando incêndio nunca faz o que é importante.\n\nO urgente sempre grita mais alto. O importante espera em silêncio, até virar urgente.\n\nReserve um bloco fixo na semana para o importante, com a mesma seriedade de uma reunião com cliente. Cada processo criado e cada pessoa treinada diminui os incêndios das próximas semanas.\n\nQuanto do seu tempo vai para o importante?",
+    "hashtags": [
+      "#gestaoempresarial",
+      "#produtividade",
+      "#lideranca"
+    ],
+    "hora": "08:30",
+    "etapa": "meio",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-09-02_urgente-x-importante/imagem.jpg",
+    "alt": "O dono que vive apagando incêndio nunca faz o que é importante."
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-09-03",
+    "data": "2026-12-17",
+    "tema": "EBITDA para PME",
+    "formato": "documento",
+    "texto": "EBITDA: o que é e quando usar na pequena empresa.\n\nO EBITDA isola o resultado da operação, sem o efeito de como a empresa é financiada nem da depreciação dos equipamentos. Por isso é muito usado em valuation e em comparações entre empresas.\n\nNa PME, o risco é confundir com caixa. Uma empresa pode ter EBITDA positivo e caixa negativo, se estiver investindo, aumentando estoque ou pagando dívida. Use os dois números juntos.\n\nJá ouviu falar de EBITDA numa conversa com banco ou investidor?",
+    "hashtags": [
+      "#gestaofinanceira",
+      "#analisefinanceira",
+      "#valuation"
+    ],
+    "hora": "10:00",
+    "etapa": "fundo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-09-03_ebitda-para-pme/documento.pdf",
+    "titulo_documento": "EBITDA para PME"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-09-04",
+    "data": "2026-12-17",
+    "tema": "Freelancer ou empresa",
+    "formato": "imagem",
+    "texto": "Freelancer e empresa não são a mesma coisa.\nE está tudo bem começar como freelancer.\n\nQuase todo prestador de serviço começa como freelancer: ele mesmo vende, faz e entrega. É um ótimo jeito de aprender.\n\nO limite aparece quando a agenda enche. A partir daí, para crescer, é preciso transformar o serviço em processo, ensinar outras pessoas e cuidar dos números. Aí nasce a empresa.\n\nVocê está em qual fase?",
+    "hashtags": [
+      "#empreendedorismo",
+      "#freelancer",
+      "#autonomo"
+    ],
+    "hora": "11:30",
+    "etapa": "topo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-09-04_freelancer-ou-empresa/imagem.jpg",
+    "alt": "Freelancer e empresa não são a mesma coisa. E está tudo bem começar como freelancer."
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-09-05",
+    "data": "2026-12-17",
+    "tema": "Marketplace: quanto sobra de R$ 100",
+    "formato": "documento",
+    "texto": "Vender em marketplace parece fácil.\nAté você fazer a conta de uma venda.\n\nMarketplace é um canal poderoso: o cliente já está lá procurando. Mas a conta é diferente da loja própria, e quem precifica igual nos dois lugares costuma perder dinheiro no marketplace.\n\nOs números deste post são de exemplo. Abra o seu painel, veja a comissão e o frete reais do seu produto e refaça a conta. Muitas vezes o preço precisa ser diferente em cada canal.\n\nVocê vende em marketplace?",
+    "hashtags": [
+      "#empreendedorismo",
+      "#marketplace",
+      "#ecommerce"
+    ],
+    "hora": "12:30",
+    "etapa": "topo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-09-05_marketplace-quanto-sobra-de-r-100/documento.pdf",
+    "titulo_documento": "Marketplace: quanto sobra de R$ 100"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-09-06",
+    "data": "2026-12-17",
+    "tema": "Cultura muda pelas práticas",
+    "formato": "documento",
+    "texto": "Quer mudar a cultura da empresa?\nNão comece pelos valores. Comece pelas práticas.\n\nTentar mudar o que as pessoas acreditam é lento e difícil. Mudar o que a empresa recompensa, celebra e repete é possível, e é o que muda o comportamento.\n\nSe você quer uma cultura de responsabilidade, por exemplo, mude quem é promovido e como os erros são tratados nas reuniões. Em poucos meses, a equipe entende o que vale de verdade.\n\nQue prática você mudaria primeiro?",
+    "hashtags": [
+      "#gestaoempresarial",
+      "#hofstede",
+      "#lideranca"
+    ],
+    "hora": "14:00",
+    "etapa": "meio",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-09-06_cultura-muda-pelas-praticas/documento.pdf",
+    "titulo_documento": "Cultura muda pelas práticas"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-09-07",
+    "data": "2026-12-17",
+    "tema": "Ponto de equilíbrio por loja",
+    "formato": "documento",
+    "texto": "Sua filial dá lucro?\nDepende de como você faz a conta.\n\nQuem tem mais de uma unidade precisa olhar cada uma separadamente. A pergunta não é só “ela dá lucro?”, mas “ela cobre os próprios custos?” e “ela ajuda a pagar a estrutura comum?”.\n\nUma loja abaixo do ponto de equilíbrio com rateio, mas acima sem ele, ainda contribui para pagar a estrutura. Fechá-la pode piorar o resultado total. Decisões assim pedem as duas contas.\n\nSua empresa tem mais de uma unidade?",
+    "hashtags": [
+      "#gestaofinanceira",
+      "#varejo",
+      "#multilojas"
+    ],
+    "hora": "16:00",
+    "etapa": "fundo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-09-07_ponto-de-equilibrio-por-loja/documento.pdf",
+    "titulo_documento": "Ponto de equilíbrio por loja"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-09-08",
+    "data": "2026-12-17",
+    "tema": "O primeiro negócio não é o definitivo",
+    "formato": "texto",
+    "texto": "Seu primeiro negócio não precisa ser o negócio da sua vida.\nEle é onde você aprende a vender, precificar e lidar com cliente.\nEsse aprendizado vai com você para todos os próximos.\n\nMuita gente trava esperando a ideia perfeita. Enquanto isso, quem começou com algo simples já aprendeu o que nenhum curso ensina: como é receber o primeiro não, ajustar o preço, cobrar um cliente atrasado.\n\nComece com o que está ao seu alcance. Se der certo, ótimo. Se não der, você sai com experiência para o próximo.\n\nO que você faria se soubesse que não precisa ser para sempre?",
+    "hashtags": [
+      "#empreendedorismo",
+      "#comecar",
+      "#mentalidade"
+    ],
+    "hora": "18:00",
+    "etapa": "topo"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-09-09",
+    "data": "2026-12-17",
+    "tema": "Orçamento anual simples",
+    "formato": "documento",
+    "texto": "Ainda não tem orçamento para 2027?\nFaça a versão simples em uma tarde:\n\nOrçamento não é previsão perfeita. É uma referência para comparar mês a mês e perceber rapidamente quando algo sai do esperado.\n\nA versão simples parte do histórico: o que você gastou em 2026, corrigido pelos reajustes conhecidos. Já é suficiente para enxergar os meses de aperto e decidir antes.\n\nSua empresa faz orçamento anual?",
+    "hashtags": [
+      "#gestaoempresarial",
+      "#planejamento2027",
+      "#controladoria"
+    ],
+    "hora": "19:30",
+    "etapa": "meio",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-09-09_orcamento-anual-simples/documento.pdf",
+    "titulo_documento": "Orçamento anual simples"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-09-10",
+    "data": "2026-12-17",
+    "tema": "Hora de sair do MEI",
+    "formato": "documento",
+    "texto": "Sinais de que está na hora de sair do MEI:\n\nO MEI é ótimo para começar, mas tem teto: faturamento, número de funcionários e sociedade.\n\nA mudança para ME traz mais imposto e mais obrigações, mas também permite crescer. Quem planeja com antecedência escolhe o melhor regime e evita a surpresa de um desenquadramento retroativo.\n\nSeu negócio está perto de algum desses limites?",
+    "hashtags": [
+      "#empreendedorismo",
+      "#mei",
+      "#microempresa"
+    ],
+    "hora": "21:00",
+    "etapa": "topo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-09-10_hora-de-sair-do-mei/documento.pdf",
+    "titulo_documento": "Hora de sair do MEI"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-10-01",
+    "data": "2026-12-18",
+    "tema": "Responder rápido vende",
+    "formato": "texto",
+    "texto": "Quem responde primeiro, muitas vezes vende.\nO cliente que pede orçamento pelo WhatsApp costuma pedir para mais de um lugar ao mesmo tempo.\nResponder em minutos pode valer mais que um desconto.\n\nVelocidade de resposta é um diferencial barato que muita empresa ignora.\n\nSe não dá para responder na hora, deixe uma mensagem automática com o prazo de retorno e as informações principais (preço, catálogo, forma de pagamento). E reserve horários fixos no dia para zerar a caixa de mensagens.\n\nQuanto tempo você leva para responder um cliente hoje?",
+    "hashtags": [
+      "#empreendedorismo",
+      "#atendimento",
+      "#whatsapp"
+    ],
+    "hora": "07:00",
+    "etapa": "topo"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-10-02",
+    "data": "2026-12-18",
+    "tema": "Reativar clientes antigos",
+    "formato": "documento",
+    "texto": "Você tem clientes que compraram e sumiram?\nEles são um canal de vendas esquecido.\n\nA base de clientes antigos costuma ser o canal mais barato e menos usado das pequenas empresas.\n\nUma campanha de reativação por mês, com mensagens personalizadas, pode trazer vendas sem nenhum anúncio. E as respostas mostram por que o cliente parou de comprar, uma informação que vale ouro.\n\nQuantos clientes antigos você tem na sua lista?",
+    "hashtags": [
+      "#gestaoempresarial",
+      "#vendas",
+      "#crm"
+    ],
+    "hora": "08:30",
+    "etapa": "meio",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-10-02_reativar-clientes-antigos/documento.pdf",
+    "titulo_documento": "Reativar clientes antigos"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-10-03",
+    "data": "2026-12-18",
+    "tema": "Curva ABC de clientes por margem",
+    "formato": "documento",
+    "texto": "Seu maior cliente pode não ser o mais lucrativo.\n\nA curva ABC por faturamento mostra quem compra mais. A curva ABC por margem mostra quem mais contribui para o lucro, e as duas listas costumam ser diferentes.\n\nClientes que exigem desconto alto, prazo longo e frete grátis podem estar consumindo boa parte da margem. Com os números na mão, a renegociação fica mais objetiva.\n\nVocê sabe quais são os seus clientes mais lucrativos?",
+    "hashtags": [
+      "#gestaofinanceira",
+      "#clientes",
+      "#rentabilidade"
+    ],
+    "hora": "10:00",
+    "etapa": "fundo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-10-03_curva-abc-de-clientes-por-margem/documento.pdf",
+    "titulo_documento": "Curva ABC de clientes por margem"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-10-04",
+    "data": "2026-12-18",
+    "tema": "Programa de indicação simples",
+    "formato": "documento",
+    "texto": "Seu melhor vendedor é o cliente satisfeito.\nMonte um programa de indicação em 3 passos:\n\nCliente indicado chega confiando, compra mais rápido e costuma pedir menos desconto.\n\nO programa não precisa de sistema: uma regra clara, um cartão ou mensagem explicando e uma planilha para anotar quem indicou quem. O importante é cumprir a recompensa sempre.\n\nVocê já pede indicação para os seus clientes?",
+    "hashtags": [
+      "#empreendedorismo",
+      "#indicacao",
+      "#marketing"
+    ],
+    "hora": "11:30",
+    "etapa": "topo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-10-04_programa-de-indicacao-simples/documento.pdf",
+    "titulo_documento": "Programa de indicação simples"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-10-05",
+    "data": "2026-12-18",
+    "tema": "Preço baixo demais afasta",
+    "formato": "texto",
+    "texto": "Preço baixo demais também afasta cliente.\nEm serviço e produto artesanal, preço muito abaixo do mercado faz o cliente desconfiar da qualidade.\nCobre o justo e entregue acima do esperado.\n\nQuem começa costuma cobrar pouco por insegurança. O efeito pode ser o contrário do esperado: atrai o cliente que só olha preço e afasta quem valoriza qualidade.\n\nPreço também comunica. Se você entrega bem, cobre de acordo e mostre por que vale: prova, garantia, cuidado no atendimento.\n\nVocê já aumentou o preço e continuou vendendo?",
+    "hashtags": [
+      "#empreendedorismo",
+      "#precificacao",
+      "#valor"
+    ],
+    "hora": "12:30",
+    "etapa": "topo"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-10-06",
+    "data": "2026-12-18",
+    "tema": "Metas e comissão para vendedores",
+    "formato": "documento",
+    "texto": "Comissão mal desenhada faz o vendedor vender o que dá menos lucro.\n\nO vendedor faz o que a comissão recompensa. Se ela é só sobre o faturamento, ele vai buscar volume, mesmo com desconto e em produto de margem baixa.\n\nLigar a comissão à margem, ou pelo menos fazer o desconto pesar para o vendedor também, alinha o interesse dele com o da empresa.\n\nComo é a comissão na sua empresa?",
+    "hashtags": [
+      "#gestaoempresarial",
+      "#gestaodevendas",
+      "#metas"
+    ],
+    "hora": "14:00",
+    "etapa": "meio",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-10-06_metas-e-comissao-para-vendedores/documento.pdf",
+    "titulo_documento": "Metas e comissão para vendedores"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-10-07",
+    "data": "2026-12-18",
+    "tema": "Margem por categoria x participação",
+    "formato": "documento",
+    "texto": "Categoria que mais vende nem sempre é a que mais dá margem.\n\nOlhar só a participação nas vendas leva a dar espaço, verba e atenção para quem gira muito, mesmo com margem baixa.\n\nCruze as duas informações: participação nas vendas e participação na margem. As categorias que geram mais margem do que vendas merecem mais exposição; as que geram menos merecem revisão de preço, custo ou espaço.\n\nValores arredondados no gráfico.",
+    "hashtags": [
+      "#gestaofinanceira",
+      "#margem",
+      "#varejo"
+    ],
+    "hora": "16:00",
+    "etapa": "fundo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-10-07_margem-por-categoria-x-participacao/documento.pdf",
+    "titulo_documento": "Margem por categoria x participação"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-10-08",
+    "data": "2026-12-18",
+    "tema": "Planilha de 4 colunas",
+    "formato": "documento",
+    "texto": "Ainda não controla nada?\nComece com uma planilha de 4 colunas.\n\nO controle financeiro mais eficiente para quem está começando é o que você consegue manter todos os dias.\n\nAnote cada entrada e cada saída, por menor que seja. Depois de três meses, você vai enxergar quanto o negócio gera, para onde vai o dinheiro e quais meses são mais fracos.\n\nQuer o modelo? Comenta “planilha”.",
+    "hashtags": [
+      "#empreendedorismo",
+      "#planilha",
+      "#controlefinanceiro"
+    ],
+    "hora": "18:00",
+    "etapa": "topo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-10-08_planilha-de-4-colunas/documento.pdf",
+    "titulo_documento": "Planilha de 4 colunas"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-10-09",
+    "data": "2026-12-18",
+    "tema": "Gestão à vista",
+    "formato": "imagem",
+    "texto": "Gestão à vista: os números no quadro, onde a equipe vê todo dia.\n\nQuando só o dono vê os números, só o dono se preocupa com eles. Quando a equipe vê a meta e o realizado todos os dias, todo mundo sabe se está no ritmo.\n\nNão precisa de TV nem de sistema: um quadro branco atualizado no fim do dia já cria esse efeito. O importante é que seja simples e sempre atualizado.\n\nSua equipe sabe se está batendo a meta?",
+    "hashtags": [
+      "#gestaoempresarial",
+      "#metas",
+      "#gestaodeequipes"
+    ],
+    "hora": "19:30",
+    "etapa": "meio",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-10-09_gestao-a-vista/imagem.jpg",
+    "alt": "Gestão à vista: os números no quadro, onde a equipe vê todo dia."
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-10-10",
+    "data": "2026-12-18",
+    "tema": "Prateleira cheia não é sucesso",
+    "formato": "texto",
+    "texto": "Prateleira cheia não é sinal de sucesso.\nEstoque parado é dinheiro que você pagou e ainda não voltou.\nCompre o que gira. Liquide o que não gira.\n\nÉ comum olhar a loja cheia e achar que está tudo bem. Mas cada produto parado é dinheiro que poderia estar pagando contas ou comprando o que vende.\n\nUma vez por mês, liste os itens que não venderam nos últimos 90 dias. Decida o que fazer com eles (promoção, kit, devolução) e evite comprar mais do mesmo.\n\nQuanto do seu estoque está parado hoje?",
+    "hashtags": [
+      "#empreendedorismo",
+      "#estoque",
+      "#varejo"
+    ],
+    "hora": "21:00",
+    "etapa": "topo"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-11-01",
+    "data": "2026-12-19",
+    "tema": "Empreender sem largar os estudos",
+    "formato": "documento",
+    "texto": "Dá para empreender sem largar os estudos?\nDá, com estas regras:\n\nEstudar e empreender ao mesmo tempo exige escolha: um negócio pequeno, com horário previsível, que não dependa de você o dia inteiro.\n\nA vantagem é enorme: você aplica o que aprende, ganha experiência real e descobre cedo se gosta de ter um negócio.\n\nVocê estuda e vende algo ao mesmo tempo? Conta aqui.",
+    "hashtags": [
+      "#empreendedorismo",
+      "#jovemempreendedor",
+      "#estudos"
+    ],
+    "hora": "07:00",
+    "etapa": "topo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-11-01_empreender-sem-largar-os-estudos/documento.pdf",
+    "titulo_documento": "Empreender sem largar os estudos"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-11-02",
+    "data": "2026-12-19",
+    "tema": "Previsão de vendas simples",
+    "formato": "documento",
+    "texto": "Previsão de vendas sem complicação:\na média dos últimos 3 meses.\n\nPrevisão de vendas parece coisa de empresa grande, mas é o que define quanto comprar, quantas pessoas escalar e quanto caixa separar.\n\nA média dos últimos três meses, corrigida pela sazonalidade do seu histórico, já é muito melhor que “acho que vai vender bem”. Compare a previsão com o realizado todo mês e ajuste.\n\nComo você planeja as compras hoje?",
+    "hashtags": [
+      "#gestaoempresarial",
+      "#planejamento",
+      "#varejo"
+    ],
+    "hora": "08:30",
+    "etapa": "meio",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-11-02_previsao-de-vendas-simples/documento.pdf",
+    "titulo_documento": "Previsão de vendas simples"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-11-03",
+    "data": "2026-12-19",
+    "tema": "Índice de sazonalidade",
+    "formato": "documento",
+    "texto": "Seu negócio tem meses fortes e fracos?\nCalcule o índice de sazonalidade.\n\nCom o índice de sazonalidade, a previsão deixa de ser “acho que vende mais em dezembro” e vira “dezembro vende 30% acima da média”.\n\nMultiplique a média mensal prevista para o ano pelo índice de cada mês e você tem uma previsão mês a mês. Ela orienta as compras, a escala de pessoas e, principalmente, o caixa dos meses fracos.\n\nQual é o mês mais forte do seu negócio?",
+    "hashtags": [
+      "#gestaofinanceira",
+      "#previsaodevendas",
+      "#planejamento"
+    ],
+    "hora": "10:00",
+    "etapa": "fundo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-11-03_indice-de-sazonalidade/documento.pdf",
+    "titulo_documento": "Índice de sazonalidade"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-11-04",
+    "data": "2026-12-19",
+    "tema": "O cliente compra o resultado",
+    "formato": "texto",
+    "texto": "Ninguém compra uma furadeira.\nCompra o furo na parede.\nVenda o resultado: tempo economizado, problema resolvido, como o cliente vai se sentir.\n\nQuem vende falando só das características do produto obriga o cliente a imaginar o benefício sozinho. Quase ninguém faz esse esforço.\n\nTroque “bolo de 3 andares com recheio de brigadeiro” por “o bolo que vai aparecer em todas as fotos do aniversário”. A descrição do produto continua, mas o que vende é o resultado.\n\nComo você descreveria o resultado do que você vende?",
+    "hashtags": [
+      "#empreendedorismo",
+      "#copywriting",
+      "#vendas"
+    ],
+    "hora": "11:30",
+    "etapa": "topo"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-11-05",
+    "data": "2026-12-19",
+    "tema": "Fornecedor: 3 perguntas",
+    "formato": "documento",
+    "texto": "Antes de fechar com um fornecedor, faça 3 perguntas:\n\nO fornecedor mais barato nem sempre é o melhor negócio. Um preço um pouco maior com 30 dias de prazo pode ser melhor para o caixa do que o mais barato pagando à vista.\n\nCompare sempre o conjunto: preço, prazo, pedido mínimo e confiabilidade de entrega.\n\nSalve para usar na próxima negociação.",
+    "hashtags": [
+      "#empreendedorismo",
+      "#fornecedores",
+      "#negociacao"
+    ],
+    "hora": "12:30",
+    "etapa": "topo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-11-05_fornecedor-3-perguntas/documento.pdf",
+    "titulo_documento": "Fornecedor: 3 perguntas"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-11-06",
+    "data": "2026-12-19",
+    "tema": "Marketplace como canal",
+    "formato": "imagem",
+    "texto": "Marketplace é canal, não é estratégia inteira.\n\nMarketplace pode trazer volume rápido, especialmente para quem está começando no digital. Mas ele cobra caro por isso e não deixa você construir relacionamento direto com o cliente.\n\nA estratégia mais segura costuma ser usar o marketplace como um dos canais, com preço calculado para ele, enquanto constrói canais próprios (loja online, redes sociais, base de clientes).\n\nQuanto das suas vendas depende de marketplace?",
+    "hashtags": [
+      "#gestaoempresarial",
+      "#ecommerce",
+      "#canaisdevenda"
+    ],
+    "hora": "14:00",
+    "etapa": "meio",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-11-06_marketplace-como-canal/imagem.jpg",
+    "alt": "Marketplace é canal, não é estratégia inteira."
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-11-07",
+    "data": "2026-12-19",
+    "tema": "Regime de caixa x competência",
+    "formato": "documento",
+    "texto": "Venda de dezembro em 3 vezes:\nem que mês ela aparece?\n\nMuitos pequenos negócios montam a “DRE” a partir do extrato bancário. Isso mostra o caixa, mas distorce o lucro: vendas parceladas aparecem meses depois, compras grandes aparecem de uma vez.\n\nO ideal é ter os dois: a DRE gerencial por competência (quando a venda e a despesa acontecem) e o fluxo de caixa (quando o dinheiro entra e sai). Cada um responde uma pergunta diferente.\n\nNa sua empresa, a DRE é feita por caixa ou por competência?",
+    "hashtags": [
+      "#gestaofinanceira",
+      "#fluxodecaixa",
+      "#contabilidade"
+    ],
+    "hora": "16:00",
+    "etapa": "fundo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-11-07_regime-de-caixa-x-competencia/documento.pdf",
+    "titulo_documento": "Regime de caixa x competência"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-11-08",
+    "data": "2026-12-19",
+    "tema": "O objetivo do primeiro ano",
+    "formato": "imagem",
+    "texto": "No primeiro ano, o objetivo principal não é ficar rico.\nÉ isto:\n\nExpectativa errada é uma das maiores causas de desistência. Quem espera lucro alto no primeiro ano se frustra, mesmo quando o negócio está indo bem.\n\nSe no fim do primeiro ano você tem clientes que compram de novo, sabe o seu custo e já não está no prejuízo, o negócio tem base para crescer.\n\nQual desses você já conquistou?",
+    "hashtags": [
+      "#empreendedorismo",
+      "#primeiroano",
+      "#expectativa"
+    ],
+    "hora": "18:00",
+    "etapa": "topo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-11-08_o-objetivo-do-primeiro-ano/imagem.jpg",
+    "alt": "No primeiro ano, o objetivo principal não é ficar rico. É isto:"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-11-09",
+    "data": "2026-12-19",
+    "tema": "Conversa difícil com a equipe",
+    "formato": "documento",
+    "texto": "Precisa ter uma conversa difícil com alguém da equipe?\n\nTodo líder adia conversas difíceis: sobre atraso, comportamento, desempenho. Enquanto isso, o problema cresce e a equipe percebe que nada acontece.\n\nUma conversa direta, baseada em fatos, com escuta e com combinado claro no final, é mais respeitosa do que meses de indiretas.\n\nQual conversa você está adiando?",
+    "hashtags": [
+      "#gestaoempresarial",
+      "#comunicacao",
+      "#gestaodepessoas"
+    ],
+    "hora": "19:30",
+    "etapa": "meio",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-11-09_conversa-dificil-com-a-equipe/documento.pdf",
+    "titulo_documento": "Conversa difícil com a equipe"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-11-10",
+    "data": "2026-12-19",
+    "tema": "Antes de assinar o aluguel",
+    "formato": "documento",
+    "texto": "Vai abrir loja física?\nFaça esta conta antes de assinar o aluguel.\n\nO aluguel parece um custo mensal, mas o contrato transforma ele numa dívida de vários anos. Se o negócio não decolar, a multa e os meses restantes continuam lá.\n\nAntes do ponto físico, teste a demanda de formas mais baratas e reversíveis. Quando a loja vier, que seja para atender clientes que já existem.\n\nVocê começou com loja física ou online?",
+    "hashtags": [
+      "#empreendedorismo",
+      "#lojafisica",
+      "#varejo"
+    ],
+    "hora": "21:00",
+    "etapa": "topo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-11-10_antes-de-assinar-o-aluguel/documento.pdf",
+    "titulo_documento": "Antes de assinar o aluguel"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-12-01",
+    "data": "2026-12-20",
+    "tema": "O teto do negócio que depende só de você",
+    "formato": "imagem",
+    "texto": "Negócio que depende só de você tem um teto.\n\nQuem vende o próprio tempo chega a um limite: as horas do dia acabam.\n\nExistem três saídas: cobrar mais por hora (especialização), vender algo que não depende de você estar presente (curso, produto, assinatura) ou ensinar outras pessoas a fazer (equipe e processo). Cada uma tem desafios, mas é assim que o negócio passa do teto.\n\nQual dessas faz mais sentido para você?",
+    "hashtags": [
+      "#empreendedorismo",
+      "#escala",
+      "#crescimento"
+    ],
+    "hora": "07:00",
+    "etapa": "topo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-12-01_o-teto-do-negocio-que-depende-so-de-voce/imagem.jpg",
+    "alt": "Negócio que depende só de você tem um teto."
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-12-02",
+    "data": "2026-12-20",
+    "tema": "Retrospectiva de fim de ano com a equipe",
+    "formato": "imagem",
+    "texto": "Antes das festas, faça uma retrospectiva com a equipe.\n4 perguntas, 1 hora:\n\nFim de ano é o momento perfeito para olhar para trás com a equipe. As pessoas que fazem o trabalho todos os dias enxergam problemas e oportunidades que o dono não vê.\n\nOuça sem se defender, anote tudo e escolha poucos compromissos para 2027. A equipe que participa da decisão se compromete mais com ela.\n\nSua empresa faz retrospectiva no fim do ano?",
+    "hashtags": [
+      "#gestaoempresarial",
+      "#lideranca",
+      "#planejamento2027"
+    ],
+    "hora": "08:30",
+    "etapa": "meio",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-12-02_retrospectiva-de-fim-de-ano-com-a-equipe/imagem.jpg",
+    "alt": "Antes das festas, faça uma retrospectiva com a equipe. 4 perguntas, 1 hora:"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-12-03",
+    "data": "2026-12-20",
+    "tema": "Dashboard de uma página",
+    "formato": "imagem",
+    "texto": "O dono não precisa de 40 gráficos.\nPrecisa de uma página com isto:\n\nPainel com dezenas de gráficos parece completo, mas ninguém olha. Uma página com poucos números, cada um comparado com meta, mês anterior ou ano anterior, mostra em minutos o que precisa de atenção.\n\nUse cores simples (verde, amarelo, vermelho) e atualize na mesma frequência em que você toma decisões: semanal ou mensal.\n\nQuer um modelo? Comenta “painel”.",
+    "hashtags": [
+      "#gestaofinanceira",
+      "#indicadores",
+      "#controladoria"
+    ],
+    "hora": "10:00",
+    "etapa": "fundo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-12-03_dashboard-de-uma-pagina/imagem.jpg",
+    "alt": "O dono não precisa de 40 gráficos. Precisa de uma página com isto:"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-12-04",
+    "data": "2026-12-20",
+    "tema": "Bio do Instagram que vende",
+    "formato": "documento",
+    "texto": "A sua bio do Instagram explica o que você vende em 3 segundos?\n\nA bio é a primeira coisa que alguém lê quando chega ao seu perfil por um post. Se ela não diz em segundos o que você faz e como comprar, a pessoa vai embora.\n\nEvite frases genéricas (“amor em cada detalhe”) e prefira informação: o quê, para quem, onde, prova e chamada para ação.\n\nCola a sua bio aqui nos comentários que eu dou um retorno.",
+    "hashtags": [
+      "#empreendedorismo",
+      "#instagramparanegocios",
+      "#bio"
+    ],
+    "hora": "11:30",
+    "etapa": "topo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-12-04_bio-do-instagram-que-vende/documento.pdf",
+    "titulo_documento": "Bio do Instagram que vende"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-12-05",
+    "data": "2026-12-20",
+    "tema": "3 perguntas de domingo",
+    "formato": "imagem",
+    "texto": "3 perguntas para fazer todo domingo:\n\nComeçar a segunda-feira sem saber a meta, as contas e a prioridade é deixar o dia ser decidido pelas mensagens que chegam.\n\nDez minutos no domingo à noite organizam a semana inteira. E a terceira pergunta é a mais importante: o resto do tempo quase sempre vai para o urgente, então escolha antes o que é importante.\n\nQual é a sua prioridade desta semana?",
+    "hashtags": [
+      "#empreendedorismo",
+      "#planejamento",
+      "#produtividade"
+    ],
+    "hora": "12:30",
+    "etapa": "topo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-12-05_3-perguntas-de-domingo/imagem.jpg",
+    "alt": "3 perguntas para fazer todo domingo:"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-12-06",
+    "data": "2026-12-20",
+    "tema": "Crise de caixa: 5 passos",
+    "formato": "documento",
+    "texto": "O caixa apertou?\nSiga esta ordem:\n\nNa pressa, muita empresa faz o caminho inverso: pega empréstimo primeiro e só depois descobre que tinha dinheiro parado no estoque e nos clientes atrasados.\n\nA ordem importa: entender o tamanho do buraco, cortar, buscar o dinheiro que já é seu, negociar e, só no fim, buscar crédito.\n\nSalve e guarde para não precisar.",
+    "hashtags": [
+      "#gestaoempresarial",
+      "#crise",
+      "#financas"
+    ],
+    "hora": "14:00",
+    "etapa": "meio",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-12-06_crise-de-caixa-5-passos/documento.pdf",
+    "titulo_documento": "Crise de caixa: 5 passos"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-12-07",
+    "data": "2026-12-20",
+    "tema": "Taxa de recompra",
+    "formato": "documento",
+    "texto": "Quantos clientes compram de novo?\n\nFaturamento pode crescer só com cliente novo, enquanto os antigos vão embora sem ninguém perceber. A taxa de recompra mostra isso.\n\nPara calcular, você precisa identificar o cliente na venda (CPF, telefone ou cadastro). Com essa base, dá para acompanhar a recompra por mês de primeira compra e ver se a fidelização está melhorando.\n\nSua empresa identifica quem compra?",
+    "hashtags": [
+      "#gestaofinanceira",
+      "#fidelizacao",
+      "#indicadores"
+    ],
+    "hora": "16:00",
+    "etapa": "fundo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-12-07_taxa-de-recompra/documento.pdf",
+    "titulo_documento": "Taxa de recompra"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-12-08",
+    "data": "2026-12-20",
+    "tema": "Quanto sobra com aulas particulares",
+    "formato": "documento",
+    "texto": "Quanto sobra dando aulas particulares ou reforço online?\n\nConta de exemplo, não promessa de ganho.\n\nAulas são um dos jeitos mais simples de transformar conhecimento em renda: não exigem estoque, local nem investimento. O cuidado é com a agenda: aula cancelada é hora perdida. Pacote mensal pago adiantado e política de remarcação resolvem boa parte disso.\n\nO que você poderia ensinar?",
+    "hashtags": [
+      "#empreendedorismo",
+      "#aulasparticulares",
+      "#rendaextra"
+    ],
+    "hora": "18:00",
+    "etapa": "topo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-12-08_quanto-sobra-com-aulas-particulares/documento.pdf",
+    "titulo_documento": "Quanto sobra com aulas particulares"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-12-09",
+    "data": "2026-12-20",
+    "tema": "Conteúdo orgânico como canal",
+    "formato": "documento",
+    "texto": "Conteúdo orgânico traz cliente?\nTraz, quando tem função:\n\nConteúdo orgânico é lento no começo, mas é o canal que mais constrói autoridade e reduz o custo de aquisição ao longo do tempo.\n\nPara ele vender, cada post precisa de uma função: atrair, gerar confiança ou converter. Um calendário equilibrado tem os três, toda semana.\n\nQual das três funções falta no seu conteúdo?",
+    "hashtags": [
+      "#gestaoempresarial",
+      "#funil",
+      "#instagram"
+    ],
+    "hora": "19:30",
+    "etapa": "meio",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-12-09_conteudo-organico-como-canal/documento.pdf",
+    "titulo_documento": "Conteúdo orgânico como canal"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-12-10",
+    "data": "2026-12-20",
+    "tema": "Você sabe o custo do seu produto?",
+    "formato": "imagem",
+    "texto": "Você sabe quanto custa o seu produto de verdade?\nConfira se não está esquecendo algum destes:\n\nA maioria das pessoas calcula só a matéria-prima e chama isso de custo. O resto vira surpresa no fim do mês.\n\nPegue o produto que você mais vende e liste tudo o que entra nele, inclusive o seu tempo. Se o preço não cobre, você precisa subir o preço, reduzir algum custo ou repensar o produto.\n\nFez a conta? O resultado te surpreendeu?",
+    "hashtags": [
+      "#empreendedorismo",
+      "#custos",
+      "#precificacao"
+    ],
+    "hora": "21:00",
+    "etapa": "topo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-12-10_voce-sabe-o-custo-do-seu-produto/imagem.jpg",
+    "alt": "Você sabe quanto custa o seu produto de verdade? Confira se não está esquecendo algum destes:"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-13-01",
+    "data": "2026-12-21",
+    "tema": "Como perder o medo de vender",
+    "formato": "documento",
+    "texto": "Tem vergonha de vender o que você faz?\n\nMuita gente boa no que faz trava na hora de oferecer. O resultado: produto ótimo, poucas vendas.\n\nO medo diminui com repetição e preparo. Escreva as 5 objeções que você mais escuta e prepare uma resposta honesta para cada uma. Na próxima vez, você vai responder com segurança em vez de dar desconto.\n\nQual objeção você mais escuta?",
+    "hashtags": [
+      "#empreendedorismo",
+      "#vendas",
+      "#objecoes"
+    ],
+    "hora": "07:00",
+    "etapa": "topo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-13-01_como-perder-o-medo-de-vender/documento.pdf",
+    "titulo_documento": "Como perder o medo de vender"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-13-02",
+    "data": "2026-12-21",
+    "tema": "Treinamento 70-20-10",
+    "formato": "documento",
+    "texto": "Como as pessoas mais aprendem no trabalho?\n\nO modelo 70-20-10 é uma referência (não uma medida exata) muito usada em desenvolvimento de pessoas: a maior parte do aprendizado vem da prática, depois da troca com colegas e líderes, e uma parte menor de cursos.\n\nNa prática: dê desafios gradativos, coloque a pessoa para aprender com quem já faz bem e use o curso como complemento, não como solução.\n\nComo sua empresa treina as pessoas?",
+    "hashtags": [
+      "#gestaoempresarial",
+      "#desenvolvimento",
+      "#gestaodepessoas"
+    ],
+    "hora": "08:30",
+    "etapa": "meio",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-13-02_treinamento-70-20-10/documento.pdf",
+    "titulo_documento": "Treinamento 70-20-10"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-13-03",
+    "data": "2026-12-21",
+    "tema": "Ruptura: a venda que você não vê",
+    "formato": "imagem",
+    "texto": "Produto em falta não aparece no relatório de vendas.\nMas custa caro:\n\nRuptura é invisível: o relatório mostra o que foi vendido, não o que deixou de ser vendido porque faltou.\n\nAcompanhe os itens de curva A diariamente, use o ponto de pedido e registre quantos dias cada item ficou em falta. Multiplicando pela venda média e pela margem, você vê o tamanho da perda e consegue justificar estoque de segurança nos itens certos.\n\nQuantos dias os seus principais produtos ficaram em falta este ano?",
+    "hashtags": [
+      "#gestaofinanceira",
+      "#gestaodeestoque",
+      "#varejo"
+    ],
+    "hora": "10:00",
+    "etapa": "fundo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-13-03_ruptura-a-venda-que-voce-nao-ve/imagem.jpg",
+    "alt": "Produto em falta não aparece no relatório de vendas. Mas custa caro:"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-13-04",
+    "data": "2026-12-21",
+    "tema": "O calendário do MEI",
+    "formato": "imagem",
+    "texto": "O calendário do MEI:\n\nSer MEI é simples, mas não é ficar sem obrigação nenhuma.\n\nO DAS vence todo mês, mesmo sem faturamento. O relatório mensal de receitas é obrigatório (e é ótimo para controlar o limite). E a declaração anual vai até 31 de maio, com multa se atrasar.\n\nColoque essas datas no lembrete do celular.",
+    "hashtags": [
+      "#empreendedorismo",
+      "#das",
+      "#dasnsimei"
+    ],
+    "hora": "11:30",
+    "etapa": "topo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-13-04_o-calendario-do-mei/imagem.jpg",
+    "alt": "O calendário do MEI:"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-13-05",
+    "data": "2026-12-21",
+    "tema": "Os 3 números de todo dono",
+    "formato": "documento",
+    "texto": "Os 3 números que todo dono precisa saber toda semana.\n\nNão precisa de painel com 30 indicadores para começar. Três números respondem as perguntas mais importantes: estou vendendo? Estou ganhando dinheiro? Vou conseguir pagar as contas?\n\nSe algum deles você não sabe responder hoje, comece por ele.\n\nQual dos três é o mais difícil para você?",
+    "hashtags": [
+      "#empreendedorismo",
+      "#gestaofinanceira",
+      "#numeros"
+    ],
+    "hora": "12:30",
+    "etapa": "topo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-13-05_os-3-numeros-de-todo-dono/documento.pdf",
+    "titulo_documento": "Os 3 números de todo dono"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-13-06",
+    "data": "2026-12-21",
+    "tema": "Checklist de abertura e fechamento",
+    "formato": "documento",
+    "texto": "O processo mais simples que toda loja deveria ter:\no checklist de abertura e fechamento.\n\nChecklist parece simples demais para fazer diferença. Mas é ele que garante que o caixa confere, que nada é esquecido e que a loja funciona igual em qualquer turno.\n\nEscreva, imprima, deixe no balcão e peça que quem fechou assine. Em poucas semanas, vira rotina.\n\nSua empresa tem checklists escritos?",
+    "hashtags": [
+      "#gestaoempresarial",
+      "#varejo",
+      "#padronizacao"
+    ],
+    "hora": "14:00",
+    "etapa": "meio",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-13-06_checklist-de-abertura-e-fechamento/documento.pdf",
+    "titulo_documento": "Checklist de abertura e fechamento"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-13-07",
+    "data": "2026-12-21",
+    "tema": "Despesa fixa crescendo devagar",
+    "formato": "documento",
+    "texto": "A despesa fixa raramente explode.\nEla cresce devagar, ano após ano.\n\nNenhum aumento parece grande isoladamente: mais uma assinatura, um reajuste de contrato, uma contratação. Somados, ao longo de dois ou três anos, viram pontos percentuais de margem.\n\nAcompanhe as despesas fixas em percentual do faturamento, ano a ano. Se a linha sobe, a estrutura está crescendo mais rápido que o negócio.\n\nQuando foi a última vez que você revisou as suas despesas fixas, uma por uma?",
+    "hashtags": [
+      "#gestaofinanceira",
+      "#custos",
+      "#controladoria"
+    ],
+    "hora": "16:00",
+    "etapa": "fundo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-13-07_despesa-fixa-crescendo-devagar/documento.pdf",
+    "titulo_documento": "Despesa fixa crescendo devagar"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-13-08",
+    "data": "2026-12-21",
+    "tema": "Rotina em blocos de tempo",
+    "formato": "imagem",
+    "texto": "Quem faz tudo ao mesmo tempo termina o dia cansado e sem avançar.\nOrganize em blocos:\n\nNum negócio pequeno, o dono faz tudo. O problema é fazer tudo ao mesmo tempo: produzir, responder mensagem, cobrar, postar.\n\nSeparar o dia em blocos reduz a troca de tarefa e deixa claro quando é hora de vender, de produzir e de olhar os números. Ajuste os horários à sua realidade, mas mantenha os blocos.\n\nComo é o seu dia hoje?",
+    "hashtags": [
+      "#empreendedorismo",
+      "#produtividade",
+      "#rotina"
+    ],
+    "hora": "18:00",
+    "etapa": "topo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-13-08_rotina-em-blocos-de-tempo/imagem.jpg",
+    "alt": "Quem faz tudo ao mesmo tempo termina o dia cansado e sem avançar. Organize em blocos:"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-13-09",
+    "data": "2026-12-21",
+    "tema": "OKR simples para PME",
+    "formato": "documento",
+    "texto": "OKR para empresa pequena:\num objetivo, três resultados.\n\nOKR é uma forma de conectar o que a empresa quer (objetivo) com números que mostram se está chegando lá (resultados-chave).\n\nEm empresa pequena, não precisa de sistema nem de vários níveis. Um objetivo por trimestre, com três resultados mensuráveis, já direciona a equipe e facilita a cobrança.\n\nQual seria o objetivo da sua empresa no primeiro trimestre?",
+    "hashtags": [
+      "#gestaoempresarial",
+      "#metas",
+      "#planejamento"
+    ],
+    "hora": "19:30",
+    "etapa": "meio",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-13-09_okr-simples-para-pme/documento.pdf",
+    "titulo_documento": "OKR simples para PME"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-13-10",
+    "data": "2026-12-21",
+    "tema": "3 metas para quem quer empreender em 2027",
+    "formato": "documento",
+    "texto": "Quer empreender em 2027?\nTroque “abrir uma empresa” por estas 3 metas:\n\n“Ano que vem eu abro minha empresa” é a promessa mais repetida de todo fim de ano.\n\nMetas pequenas, com prazo e com número, saem do papel. Validar até março, formalizar quando houver vendas recorrentes e guardar uma reserva em paralelo: três passos que cabem em qualquer rotina.\n\nQual é a sua meta para 2027?",
+    "hashtags": [
+      "#empreendedorismo",
+      "#metas2027",
+      "#planejamento"
+    ],
+    "hora": "21:00",
+    "etapa": "topo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-13-10_3-metas-para-quem-quer-empreender-em-202/documento.pdf",
+    "titulo_documento": "3 metas para quem quer empreender em 2027"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-14-01",
+    "data": "2026-12-22",
+    "tema": "Nem todo cliente vale a pena",
+    "formato": "imagem",
+    "texto": "Nem todo cliente vale a pena.\nSinais de alerta:\n\nNo começo, aceitar qualquer cliente parece obrigatório. Mas alguns clientes custam mais do que pagam: tempo, estresse e retrabalho.\n\nNão é sobre ser arrogante. É sobre proteger o tempo para quem valoriza o seu trabalho e indica outros clientes parecidos.\n\nJá teve que dispensar um cliente?",
+    "hashtags": [
+      "#empreendedorismo",
+      "#clientes",
+      "#negocios"
+    ],
+    "hora": "07:00",
+    "etapa": "topo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-14-01_nem-todo-cliente-vale-a-pena/imagem.jpg",
+    "alt": "Nem todo cliente vale a pena. Sinais de alerta:"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-14-02",
+    "data": "2026-12-22",
+    "tema": "Negociar com fornecedor: 3 alavancas",
+    "formato": "documento",
+    "texto": "Negociar com fornecedor não é só pedir desconto.\nUse as 3 alavancas:\n\nA negociação com fornecedor costuma ficar no “consegue um desconto?”. Mas o fornecedor também tem problemas: precisa de previsibilidade, de volume e de cliente que paga em dia.\n\nQuando você oferece algo que resolve o problema dele, consegue condições melhores: preço, prazo ou entrega.\n\nQuando foi a última vez que você renegociou com os seus principais fornecedores?",
+    "hashtags": [
+      "#gestaoempresarial",
+      "#fornecedores",
+      "#compras"
+    ],
+    "hora": "08:30",
+    "etapa": "meio",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-14-02_negociar-com-fornecedor-3-alavancas/documento.pdf",
+    "titulo_documento": "Negociar com fornecedor: 3 alavancas"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-14-03",
+    "data": "2026-12-22",
+    "tema": "Prazo médio de recebimento",
+    "formato": "imagem",
+    "texto": "Quantos dias sua empresa leva para receber?\n\nO prazo médio de recebimento mostra quanto tempo, em média, o dinheiro das vendas leva para entrar no caixa. Ele cresce sem ninguém decidir: mais vendas parceladas, mais clientes a prazo, mais atrasos.\n\nCada dia a mais de PMR é dinheiro que você precisa financiar. Com R$ 5 mil por dia de faturamento, 10 dias a mais significam R$ 50 mil a mais de capital de giro.\n\nQual é o PMR da sua empresa hoje?",
+    "hashtags": [
+      "#gestaofinanceira",
+      "#capitaldegiro",
+      "#financas"
+    ],
+    "hora": "10:00",
+    "etapa": "fundo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-14-03_prazo-medio-de-recebimento/imagem.jpg",
+    "alt": "Quantos dias sua empresa leva para receber?"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-14-04",
+    "data": "2026-12-22",
+    "tema": "Pós-venda que faz voltar",
+    "formato": "documento",
+    "texto": "Vender de novo para quem já comprou é mais barato que achar cliente novo.\n\nA maioria dos pequenos negócios vende e esquece o cliente. Ele até gostou, mas na próxima compra lembra de outro.\n\nUm pós-venda simples mantém a sua marca na cabeça dele sem parecer insistente, porque cada mensagem tem um motivo. Ajuste os prazos ao ciclo de compra do seu produto.\n\nVocê faz algum contato depois da venda?",
+    "hashtags": [
+      "#empreendedorismo",
+      "#posvenda",
+      "#fidelizacao"
+    ],
+    "hora": "11:30",
+    "etapa": "topo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-14-04_pos-venda-que-faz-voltar/documento.pdf",
+    "titulo_documento": "Pós-venda que faz voltar"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-14-05",
+    "data": "2026-12-22",
+    "tema": "O que muda com o CNPJ",
+    "formato": "imagem",
+    "texto": "O que muda quando você tira o CNPJ:\n\nMuita gente adia a formalização achando que é só mais um imposto. Na prática, o CNPJ abre portas: empresas que só compram com nota, crédito com condições de empresa e proteção do INSS.\n\nPara quem cabe no MEI, o custo mensal é baixo. Vale comparar o que você ganha com o que você paga.\n\nVocê já é formalizado?",
+    "hashtags": [
+      "#empreendedorismo",
+      "#cnpj",
+      "#formalizacao"
+    ],
+    "hora": "12:30",
+    "etapa": "topo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-14-05_o-que-muda-com-o-cnpj/imagem.jpg",
+    "alt": "O que muda quando você tira o CNPJ:"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-14-06",
+    "data": "2026-12-22",
+    "tema": "Terceirizar ou fazer dentro",
+    "formato": "imagem",
+    "texto": "Terceirizar ou fazer dentro da empresa?\n3 perguntas para decidir:\n\nContabilidade, limpeza, entregas, marketing, TI: quase tudo pode ser feito dentro ou fora. A decisão certa depende do que é estratégico e do volume.\n\nAtividade que diferencia a sua empresa merece estar perto. Atividade de apoio, sem volume para uma pessoa inteira, geralmente fica mais barata e melhor com um parceiro especializado.\n\nO que você terceiriza hoje?",
+    "hashtags": [
+      "#gestaoempresarial",
+      "#estrategia",
+      "#gestao"
+    ],
+    "hora": "14:00",
+    "etapa": "meio",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-14-06_terceirizar-ou-fazer-dentro/imagem.jpg",
+    "alt": "Terceirizar ou fazer dentro da empresa? 3 perguntas para decidir:"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-14-07",
+    "data": "2026-12-22",
+    "tema": "Margem bruta, de contribuição e líquida",
+    "formato": "documento",
+    "texto": "Margem bruta, de contribuição e líquida:\nnão são a mesma coisa.\n\nQuem confunde as margens toma decisões erradas de preço e desconto. A margem bruta parece confortável, mas ainda não descontou impostos, taxas, comissão e frete.\n\nPara decidir desconto, promoção ou mix, use a margem de contribuição. Para saber se o negócio como um todo funciona, olhe a margem líquida.\n\nQual dessas você acompanha?",
+    "hashtags": [
+      "#gestaofinanceira",
+      "#precificacao",
+      "#dre"
+    ],
+    "hora": "16:00",
+    "etapa": "fundo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-14-07_margem-bruta-de-contribuicao-e-liquida/documento.pdf",
+    "titulo_documento": "Margem bruta, de contribuição e líquida"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-14-08",
+    "data": "2026-12-22",
+    "tema": "O desconto que come o lucro",
+    "formato": "documento",
+    "texto": "Dar desconto para ganhar cliente parece bom negócio.\nAté você ver a conta.\n\nO desconto sai inteiro do seu lucro, não do preço. Por isso 15% de desconto podem levar metade do que sobrava.\n\nAntes de anunciar promoção, faça a conta de quanto precisa vender a mais para empatar. Se o número for irreal, troque o desconto por algo que custa menos para você e vale mais para o cliente.\n\nJá fez promoção e se arrependeu?",
+    "hashtags": [
+      "#empreendedorismo",
+      "#desconto",
+      "#lucro"
+    ],
+    "hora": "18:00",
+    "etapa": "topo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-14-08_o-desconto-que-come-o-lucro/documento.pdf",
+    "titulo_documento": "O desconto que come o lucro"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-14-09",
+    "data": "2026-12-22",
+    "tema": "Quando implantar um sistema",
+    "formato": "documento",
+    "texto": "Sua empresa ainda vive de planilha e caderno?\nSinais de que é hora de um sistema de gestão:\n\nSistema de gestão (ERP) não resolve desorganização. Ele acelera o que já existe: se o processo é bom, fica mais rápido; se é ruim, os erros se multiplicam.\n\nAntes de escolher, desenhe como funciona a venda, a compra, o estoque e o financeiro. Depois busque o sistema que se encaixa nisso, e não o contrário.\n\nQue sistema você usa hoje?",
+    "hashtags": [
+      "#gestaoempresarial",
+      "#tecnologia",
+      "#processos"
+    ],
+    "hora": "19:30",
+    "etapa": "meio",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-14-09_quando-implantar-um-sistema/documento.pdf",
+    "titulo_documento": "Quando implantar um sistema"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-14-10",
+    "data": "2026-12-22",
+    "tema": "Dezembro: 4 perguntas sobre o ano",
+    "formato": "imagem",
+    "texto": "Dezembro é o mês de olhar o ano com números:\n\nAntes de definir metas para 2027, olhe o que aconteceu em 2026. Os números mostram onde está o dinheiro: o produto mais lucrativo, o cliente mais fiel, o mês mais fraco.\n\nCom isso em mãos, as metas deixam de ser chute. Você sabe o que repetir, o que cortar e onde investir.\n\nConsegue responder as 4?",
+    "hashtags": [
+      "#empreendedorismo",
+      "#planejamento2027",
+      "#balanco"
+    ],
+    "hora": "21:00",
+    "etapa": "topo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-14-10_dezembro-4-perguntas-sobre-o-ano/imagem.jpg",
+    "alt": "Dezembro é o mês de olhar o ano com números:"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-15-01",
+    "data": "2026-12-23",
+    "tema": "Comece com um nicho pequeno",
+    "formato": "documento",
+    "texto": "Começar com um nicho pequeno parece limitar o negócio.\nNa prática, é o que faz ele crescer.\n\nQuando você fala com todo mundo, a mensagem fica genérica e ninguém se identifica. Quando fala com um público específico, a pessoa pensa “é exatamente o que eu preciso”.\n\nNicho também facilita a indicação: “conheço uma moça que só faz bolo de festa infantil temática” é muito mais fácil de lembrar do que “conheço uma moça que faz bolos”.\n\nQual seria o nicho do seu negócio?",
+    "hashtags": [
+      "#empreendedorismo",
+      "#nicho",
+      "#posicionamento"
+    ],
+    "hora": "07:00",
+    "etapa": "topo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-15-01_comece-com-um-nicho-pequeno/documento.pdf",
+    "titulo_documento": "Comece com um nicho pequeno"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-15-02",
+    "data": "2026-12-23",
+    "tema": "Reunião mensal de sócios",
+    "formato": "imagem",
+    "texto": "Sócios que só conversam quando dá problema, brigam.\nReunião mensal de sócios:\n\nSociedade é como casamento: o que não é conversado vira mágoa. A reunião mensal cria o espaço certo para números, decisões e alinhamento, sem esperar a crise.\n\nUma hora por mês, com pauta fixa e decisões registradas, evita a maior parte dos conflitos entre sócios.\n\nVocê e seu sócio têm uma reunião fixa?",
+    "hashtags": [
+      "#gestaoempresarial",
+      "#governanca",
+      "#gestao"
+    ],
+    "hora": "08:30",
+    "etapa": "meio",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-15-02_reuniao-mensal-de-socios/imagem.jpg",
+    "alt": "Sócios que só conversam quando dá problema, brigam. Reunião mensal de sócios:"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-15-03",
+    "data": "2026-12-23",
+    "tema": "Payback de um investimento",
+    "formato": "imagem",
+    "texto": "Vale a pena investir em reforma, equipamento ou loja nova?\nComece pelo payback:\n\nPayback responde uma pergunta simples: em quanto tempo o investimento se paga? É a primeira conta antes de qualquer decisão de investimento em PME.\n\nUse o ganho em margem de contribuição (ou a economia gerada), não o aumento de faturamento. E compare o prazo com o risco: quanto mais longo o payback, maior a chance de algo mudar no caminho.\n\nQual investimento você está avaliando para 2027?",
+    "hashtags": [
+      "#gestaofinanceira",
+      "#payback",
+      "#analisefinanceira"
+    ],
+    "hora": "10:00",
+    "etapa": "fundo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-15-03_payback-de-um-investimento/imagem.jpg",
+    "alt": "Vale a pena investir em reforma, equipamento ou loja nova? Comece pelo payback:"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-15-04",
+    "data": "2026-12-23",
+    "tema": "Sobrou dinheiro: o que fazer",
+    "formato": "imagem",
+    "texto": "Sobrou dinheiro no mês. E agora?\nUma ordem simples:\n\nO primeiro mês com sobra costuma virar compra de equipamento novo, troca de logo ou estoque de um produto que ninguém pediu.\n\nA ordem importa: primeiro proteger o negócio (reserva), depois garantir a sua renda, depois apostar no que já funciona. Gasto novo vem por último, quando os três anteriores estão em dia.\n\nQual é a sua prioridade quando sobra dinheiro?",
+    "hashtags": [
+      "#empreendedorismo",
+      "#reserva",
+      "#financas"
+    ],
+    "hora": "11:30",
+    "etapa": "topo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-15-04_sobrou-dinheiro-o-que-fazer/imagem.jpg",
+    "alt": "Sobrou dinheiro no mês. E agora? Uma ordem simples:"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-15-05",
+    "data": "2026-12-23",
+    "tema": "Quanto sobra com brechó online",
+    "formato": "documento",
+    "texto": "Quanto sobra revendendo roupa usada pela internet?\n\nConta de exemplo, não promessa de ganho.\n\nBrechó tem margem boa por peça, mas o trabalho está no garimpo, na fotografia e no tempo para cada peça vender. Peça parada vira dinheiro preso.\n\nDefina uma regra: peça sem venda em 60 dias entra em promoção ou num lote. Assim o dinheiro volta a girar.",
+    "hashtags": [
+      "#empreendedorismo",
+      "#brecho",
+      "#modacircular"
+    ],
+    "hora": "12:30",
+    "etapa": "topo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-15-05_quanto-sobra-com-brecho-online/documento.pdf",
+    "titulo_documento": "Quanto sobra com brechó online"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-15-06",
+    "data": "2026-12-23",
+    "tema": "Contratar pelo comportamento",
+    "formato": "documento",
+    "texto": "Contrate pelo comportamento.\nTreine a técnica.\n\nMuitas contratações dão errado não por falta de técnica, mas por atitude: atraso, falta de cuidado com o cliente, dificuldade de trabalhar em equipe.\n\nPerguntas sobre situações reais do passado mostram como a pessoa age, não como ela acha que age. E, para funções que exigem técnica específica, combine a entrevista com um teste prático curto.\n\nQual pergunta você nunca deixa de fazer numa entrevista?",
+    "hashtags": [
+      "#gestaoempresarial",
+      "#contratacao",
+      "#rh"
+    ],
+    "hora": "14:00",
+    "etapa": "meio",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-15-06_contratar-pelo-comportamento/documento.pdf",
+    "titulo_documento": "Contratar pelo comportamento"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-15-07",
+    "data": "2026-12-23",
+    "tema": "Fechamento de 2026: 6 números",
+    "formato": "documento",
+    "texto": "Antes de planejar 2027, feche 2026 com estes números:\n\nO planejamento do ano começa pelo fechamento do ano anterior. Sem saber quanto vendeu por mês, qual foi a margem e como ficaram os prazos, as metas de 2027 viram chute.\n\nSepare esses seis números na primeira semana de janeiro. Eles alimentam a previsão de vendas (com a sazonalidade), o orçamento e o fluxo de caixa do novo ano.\n\nQuer ajuda para fazer o fechamento da sua empresa? Me manda uma mensagem.",
+    "hashtags": [
+      "#gestaofinanceira",
+      "#planejamento2027",
+      "#controladoria"
+    ],
+    "hora": "16:00",
+    "etapa": "fundo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-15-07_fechamento-de-2026-6-numeros/documento.pdf",
+    "titulo_documento": "Fechamento de 2026: 6 números"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-15-08",
+    "data": "2026-12-23",
+    "tema": "Motivação x rotina",
+    "formato": "texto",
+    "texto": "Motivação te faz começar.\nRotina te faz continuar.\nNum negócio pequeno, o que mais pesa no resultado é repetir o básico todos os dias: vender, entregar e anotar os números.\n\nOs dias de muita motivação são poucos. Os dias comuns, em que dá preguiça de responder cliente e de anotar despesa, são a maioria.\n\nQuem cria rotina para o básico não depende de motivação. E é essa constância que, mês após mês, separa os negócios que crescem dos que param no meio do caminho.\n\nQual hábito você quer criar em 2027?",
+    "hashtags": [
+      "#empreendedorismo",
+      "#disciplina",
+      "#rotina"
+    ],
+    "hora": "18:00",
+    "etapa": "topo"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-15-09",
+    "data": "2026-12-23",
+    "tema": "Planejamento 2027 com a equipe",
+    "formato": "documento",
+    "texto": "O planejamento de 2027 fica melhor com a equipe junto.\n\nPlanejamento feito só pelo dono e apresentado em janeiro costuma ser esquecido em fevereiro. Quando a equipe participa, entende o porquê das metas e se compromete com elas.\n\nMeio período antes das festas é suficiente: números do ano, retrospectiva, metas e responsáveis. A primeira revisão já fica marcada para o fim de janeiro.\n\nComo sua empresa faz o planejamento do ano?",
+    "hashtags": [
+      "#gestaoempresarial",
+      "#lideranca",
+      "#metas"
+    ],
+    "hora": "19:30",
+    "etapa": "meio",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-15-09_planejamento-2027-com-a-equipe/documento.pdf",
+    "titulo_documento": "Planejamento 2027 com a equipe"
+  },
+  {
+    "id": "2026-12_ciclo-02_dia-15-10",
+    "data": "2026-12-23",
+    "tema": "5 lições para começar em 2027",
+    "formato": "documento",
+    "texto": "Vai começar seu negócio em 2027?\n5 lições desta série para levar com você:\n\nFim de ano é época de planos. Para quem quer empreender, o melhor plano é simples: validar, fazer a conta, separar o dinheiro, começar específico e acompanhar os números.\n\nNenhuma dessas lições exige dinheiro. Todas exigem constância.\n\nQual delas você vai aplicar primeiro?",
+    "hashtags": [
+      "#empreendedorismo",
+      "#2027",
+      "#comecar"
+    ],
+    "hora": "21:00",
+    "etapa": "topo",
+    "arquivo": "posts-linkedin/2026-12_ciclo-02/dia-15-10_5-licoes-para-comecar-em-2027/documento.pdf",
+    "titulo_documento": "5 lições para começar em 2027"
   }
 ]

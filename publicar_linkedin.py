@@ -226,33 +226,43 @@ def main():
         log("Teste concluído. Nada foi publicado.")
         return
 
-    if not do_dia:
-        log("Nada agendado para hoje.")
+    # Vários posts por dia: cada post tem "hora" (HH:MM, Brasília). Execução agendada publica no máximo
+    # MAX_POR_EXECUCAO post(s) cuja hora já passou (o mais antigo primeiro), incluindo sobras de ontem.
+    # Disparo manual com DATA publica de uma vez todos os posts vencidos daquela data. Sem "hora" = 00:00.
+    manual = bool((os.environ.get("DATA") or "").strip())
+    agora = dt.datetime.now(BRT)
+    hoje = agora.date().isoformat()
+    ontem = (agora.date() - dt.timedelta(days=1)).isoformat()
+    hhmm = agora.strftime("%H:%M")
+    if manual:
+        cand = [p for p in agenda if p["data"] == data and (data < hoje or p.get("hora", "00:00") <= hhmm)]
+        limite = int(os.environ.get("MAX_POR_EXECUCAO") or 50)
     else:
-        dono = None
-        for p in do_dia:
-            chave = p["id"]
-            if chave in publicados:
-                log(f"{chave} já publicado em {publicados[chave]['em']}. Pulando.")
-                continue
-            checar_post(p)
-            dono = dono or autor()[0]
-            log(f"Publicando {chave} ({p['tema']}, {p['formato']})...")
-            post, link = publicar(p, dono)
-            publicados[chave] = {"em": dt.datetime.now(BRT).isoformat(timespec="seconds"), "post": post, "link": link}
-            (RAIZ / "publicados-linkedin.json").write_text(
-                json.dumps(publicados, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-            log(f"Publicado: {link}")
-            com = (p.get("primeiro_comentario") or "").strip()
-            if com:
-                try:
-                    comentar(post, dono, com)
-                    log("Primeiro comentário publicado.")
-                except Falha as e:
-                    log(f"Aviso: o post saiu, mas o primeiro comentário falhou: {e}")
+        cand = [p for p in agenda if p["data"] == ontem or (p["data"] == hoje and p.get("hora", "00:00") <= hhmm)]
+        limite = int(os.environ.get("MAX_POR_EXECUCAO") or 1)
+    pendentes = sorted((p for p in cand if p["id"] not in publicados), key=lambda p: (p["data"], p.get("hora", "00:00")))
+    log(f"Pendentes com horário vencido: {len(pendentes)} | limite desta execução: {limite}")
+    dono = None
+    for p in pendentes[:limite]:
+        chave = p["id"]
+        checar_post(p)
+        dono = dono or autor()[0]
+        log(f"Publicando {chave} ({p['tema']}, {p.get('hora', '')}, {p['formato']})...")
+        post, link = publicar(p, dono)
+        publicados[chave] = {"em": dt.datetime.now(BRT).isoformat(timespec="seconds"), "post": post, "link": link}
+        (RAIZ / "publicados-linkedin.json").write_text(
+            json.dumps(publicados, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        log(f"Publicado: {link}")
+        com = (p.get("primeiro_comentario") or "").strip()
+        if com:
+            try:
+                comentar(post, dono, com)
+                log("Primeiro comentário publicado.")
+            except Falha as e:
+                log(f"Aviso: o post saiu, mas o primeiro comentário falhou: {e}")
 
     # Falhar de propósito faz o GitHub mandar e-mail: é o lembrete para renovar o token.
-    if restam is not None and restam <= AVISO_DIAS:
+    if restam is not None and restam <= AVISO_DIAS and (manual or "07:00" <= hhmm < "07:15"):
         raise Falha(f"LEMBRETE: o token do LinkedIn vence em {restam} dia(s). "
                     f"Gere um novo (CONFIGURAR-LINKEDIN.md, passo 2). O post de hoje foi tratado normalmente.")
 

@@ -29,15 +29,19 @@ def main():
     ini = dt.date.fromisoformat(cron["inicio"])
     novos = []
     for p in cron["posts"]:
-        pasta = f"dia-{p['dia']:02d}_{slug(p['tema'])}"
+        base = f"dia-{p['dia']:02d}" + (f"-{p['slot']:02d}" if p.get("slot") else "")
+        pasta = f"{base}_{slug(p['tema'])}"
         item = {
-            "id": f"{a.ciclo}_dia-{p['dia']:02d}",
+            "id": f"{a.ciclo}_{base}",
             "data": (ini + dt.timedelta(days=p["dia"] - 1)).isoformat(),
             "tema": p["tema"],
             "formato": p["formato"],
             "texto": p["texto"],
             "hashtags": p.get("hashtags", []),
         }
+        for k in ("hora", "etapa"):
+            if p.get(k):
+                item[k] = p[k]
         nome = {"documento": "documento.pdf", "imagem": "imagem.jpg"}.get(p["formato"])
         if nome:
             origem = src / pasta / nome
@@ -58,7 +62,7 @@ def main():
     arq = repo / "agenda-linkedin.json"
     agenda = json.loads(arq.read_text(encoding="utf-8")) if arq.exists() else []
     ids = {n["id"] for n in novos}
-    agenda = sorted([x for x in agenda if x["id"] not in ids] + novos, key=lambda x: (x["data"], x["id"]))
+    agenda = sorted([x for x in agenda if x["id"] not in ids] + novos, key=lambda x: (x["data"], x.get("hora", ""), x["id"]))
     arq.write_text(json.dumps(agenda, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"OK: {len(novos)} posts do LinkedIn na agenda ({novos[0]['data']} a {novos[-1]['data']})")
 

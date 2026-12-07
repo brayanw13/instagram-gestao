@@ -1,6 +1,6 @@
 # LinkedIn: configuração (uma vez só)
 
-O workflow **Publicar post do dia no LinkedIn** publica 1 post por dia no seu perfil pessoal, a partir de `agenda-linkedin.json`. O disparo está marcado para 06:07 de Brasília, com reserva às 09:37. Como o GitHub atrasa o horário, o post costuma sair entre 8h e 10h.
+O workflow **Publicar posts do LinkedIn** roda a cada 15 minutos e publica no seu perfil pessoal os posts de `agenda-linkedin.json` cujo horário (`hora`) já passou, no máximo 1 por execução.
 
 Enquanto o token não estiver configurado, o workflow só registra "LinkedIn ainda não configurado" e termina sem erro.
 
@@ -43,13 +43,12 @@ Não cole o token em nenhum arquivo, issue ou chat.
 
 ## 4. Testar sem publicar
 
-**Actions → Publicar post do dia no LinkedIn → Run workflow**, com modo `teste`. O log deve mostrar o seu nome, "Permissão de publicação OK" e "arquivo e texto OK". Nada é publicado.
+**Actions → Publicar posts do LinkedIn → Run workflow**, com modo `teste`. O log deve mostrar o seu nome, "Permissão de publicação OK" e "arquivo e texto OK". Nada é publicado.
 
 ## Rotina
 
-- **Renovação do token:** a partir de 7 dias antes do vencimento, o workflow publica normalmente e depois termina com erro de propósito. O GitHub te manda e-mail. Repita o passo 2 e atualize `LI_TOKEN` e `LI_TOKEN_VENCE`.
-- **Primeira hora:** o post sai entre 8h e 10h. Responda os comentários logo depois de ele sair. No LinkedIn é isso que mais pesa no alcance.
+- **Renovação do token:** a partir de 7 dias antes do vencimento, a execução das 7h termina com erro de propósito (uma vez por dia), depois de publicar normalmente. O GitHub te manda e-mail. Repita o passo 2 e atualize `LI_TOKEN` e `LI_TOKEN_VENCE`.
 - **Falhou um dia:** **Run workflow** com modo `publicar` e a data.
 - **Novo ciclo:** rode o `render_linkedin.py` e depois `scripts/montar_agenda_linkedin.py` (veja o README).
-- **Mudar horário:** edite o `cron` em `.github/workflows/publicar-linkedin.yml` (horário em UTC = Brasília + 3h).
-- **Pausar:** **Actions → Publicar post do dia no LinkedIn → ⋯ → Disable workflow**.
+- **Mudar horário de um post:** edite o campo `hora` dele em `agenda-linkedin.json`.
+- **Pausar:** **Actions → Publicar posts do LinkedIn → ⋯ → Disable workflow**.
