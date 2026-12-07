@@ -1,11 +1,9 @@
-name: Publicar post do dia no LinkedIn
+name: Publicar posts do LinkedIn
 
 on:
   schedule:
-    # O GitHub costuma atrasar o disparo em algumas horas. Principal: 06:07 de Brasília (09:07 UTC).
-    - cron: "7 9 * * *"
-    # Reserva: 09:37 de Brasília (12:37 UTC). Se o principal já publicou, só confere (nunca publica duas vezes).
-    - cron: "37 12 * * *"
+    # A cada 15 minutos: cada execução publica no máximo 1 post cujo horário já passou.
+    - cron: "*/15 * * * *"
   workflow_dispatch:
     inputs:
       modo:
