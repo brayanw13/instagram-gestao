@@ -3711,5 +3711,159 @@
     ],
     "hora": "21:00",
     "etapa": "topo"
+  },
+  {
+    "id": "2026-12_teste-14-dias_dia-01",
+    "data": "2026-12-30",
+    "tema": "Nota fiscal no Mercado Livre em 2027",
+    "formato": "carrossel",
+    "imagens": [
+      "posts/2026-12_teste-14-dias/dia-01_nota-fiscal-no-mercado-livre-em-2027/slide-1.jpg",
+      "posts/2026-12_teste-14-dias/dia-01_nota-fiscal-no-mercado-livre-em-2027/slide-2.jpg",
+      "posts/2026-12_teste-14-dias/dia-01_nota-fiscal-no-mercado-livre-em-2027/slide-3.jpg",
+      "posts/2026-12_teste-14-dias/dia-01_nota-fiscal-no-mercado-livre-em-2027/slide-4.jpg",
+      "posts/2026-12_teste-14-dias/dia-01_nota-fiscal-no-mercado-livre-em-2027/slide-5.jpg"
+    ],
+    "legenda": "Vendeu por R$ 120, o cliente pagou R$ 128 com o frete e a nota saiu com R$ 120? Essa diferença pode virar problema no despacho.\n\nPela documentação do Mercado Livre, a partir de 01/01/2027 a plataforma compara o total da NF-e emitida fora dela com o valor pago pelo comprador. Frete, descontos e acréscimos do parcelamento entram nessa conta.\n\nConfirme com o seu contador como isso fica no seu caso. Fonte: documentação do Mercado Livre, consultada em 30/12/2026. Valores de exemplo.\n\nManda para quem emite as suas notas.",
+    "hashtags": [
+      "#mercadolivre",
+      "#notafiscal",
+      "#ecommerce",
+      "#marketplace",
+      "#pme"
+    ],
+    "hora": "18:30"
+  },
+  {
+    "id": "2026-12_teste-14-dias_dia-03",
+    "data": "2027-01-01",
+    "tema": "Desconto x margem",
+    "formato": "carrossel",
+    "imagens": [
+      "posts/2026-12_teste-14-dias/dia-03_desconto-x-margem/slide-1.jpg",
+      "posts/2026-12_teste-14-dias/dia-03_desconto-x-margem/slide-2.jpg",
+      "posts/2026-12_teste-14-dias/dia-03_desconto-x-margem/slide-3.jpg",
+      "posts/2026-12_teste-14-dias/dia-03_desconto-x-margem/slide-4.jpg",
+      "posts/2026-12_teste-14-dias/dia-03_desconto-x-margem/slide-5.jpg"
+    ],
+    "legenda": "Um desconto de 15% não tira 15% do lucro. Em um produto com margem de 30%, ele tira metade.\n\nR$ 100 com custo de R$ 70 deixa R$ 30. Por R$ 85, deixa R$ 15. Para ganhar os mesmos R$ 30, você precisa vender duas unidades em vez de uma.\n\nConta de exemplo, não promessa de ganho. Os valores mudam por cidade e segmento.\n\nSalva para conferir antes do próximo desconto.",
+    "hashtags": [
+      "#margem",
+      "#lucro",
+      "#varejo",
+      "#precificacao",
+      "#pme"
+    ],
+    "hora": "18:30"
+  },
+  {
+    "id": "2026-12_teste-14-dias_dia-05",
+    "data": "2027-01-03",
+    "tema": "Markup x margem no varejo",
+    "formato": "carrossel",
+    "imagens": [
+      "posts/2026-12_teste-14-dias/dia-05_markup-x-margem-no-varejo/slide-1.jpg",
+      "posts/2026-12_teste-14-dias/dia-05_markup-x-margem-no-varejo/slide-2.jpg",
+      "posts/2026-12_teste-14-dias/dia-05_markup-x-margem-no-varejo/slide-3.jpg",
+      "posts/2026-12_teste-14-dias/dia-05_markup-x-margem-no-varejo/slide-4.jpg",
+      "posts/2026-12_teste-14-dias/dia-05_markup-x-margem-no-varejo/slide-5.jpg"
+    ],
+    "legenda": "Somar 50% em cima do custo não deixa 50% do preço no seu bolso. Deixa 33,3%.\n\nCusto de R$ 80 mais 50% dá R$ 120. Os R$ 40 de diferença são um terço do preço, e ainda precisam pagar imposto, taxa e despesa fixa.\n\nConta de exemplo, não promessa de ganho. Os valores mudam por cidade e segmento.\n\nComenta: sua margem média está acima ou abaixo de 30%?",
+    "hashtags": [
+      "#markup",
+      "#margem",
+      "#precificacao",
+      "#varejo",
+      "#lucro"
+    ],
+    "hora": "18:30"
+  },
+  {
+    "id": "2026-12_teste-14-dias_dia-07",
+    "data": "2027-01-05",
+    "tema": "Calendário 2027 com prazo de preparação",
+    "formato": "carrossel",
+    "imagens": [
+      "posts/2026-12_teste-14-dias/dia-07_calendario-2027-com-prazo-de-preparacao/slide-1.jpg",
+      "posts/2026-12_teste-14-dias/dia-07_calendario-2027-com-prazo-de-preparacao/slide-2.jpg",
+      "posts/2026-12_teste-14-dias/dia-07_calendario-2027-com-prazo-de-preparacao/slide-3.jpg",
+      "posts/2026-12_teste-14-dias/dia-07_calendario-2027-com-prazo-de-preparacao/slide-4.jpg",
+      "posts/2026-12_teste-14-dias/dia-07_calendario-2027-com-prazo-de-preparacao/slide-5.jpg"
+    ],
+    "legenda": "Data comercial preparada em cima da hora costuma virar compra cara e desconto apressado.\n\nO último slide traz 8 datas de 2027 com o dia de começar, 45 dias antes. E antes de gastar com campanha, divida o custo pela sua margem de contribuição: R$ 1.200 com margem de 30% exigem R$ 4.000 em vendas extras só para empatar.\n\nConta de exemplo, não promessa de ganho. Os valores mudam por cidade e segmento.\n\nSalva para programar as compras do ano.",
+    "hashtags": [
+      "#varejo",
+      "#datascomerciais",
+      "#planejamento",
+      "#margem",
+      "#pme"
+    ],
+    "hora": "18:30"
+  },
+  {
+    "id": "2026-12_teste-14-dias_dia-09",
+    "data": "2027-01-07",
+    "tema": "Vendeu 80 mil e lucrou 1.340",
+    "formato": "carrossel",
+    "imagens": [
+      "posts/2026-12_teste-14-dias/dia-09_vendeu-80-mil-e-lucrou-1-340/slide-1.jpg",
+      "posts/2026-12_teste-14-dias/dia-09_vendeu-80-mil-e-lucrou-1-340/slide-2.jpg",
+      "posts/2026-12_teste-14-dias/dia-09_vendeu-80-mil-e-lucrou-1-340/slide-3.jpg",
+      "posts/2026-12_teste-14-dias/dia-09_vendeu-80-mil-e-lucrou-1-340/slide-4.jpg",
+      "posts/2026-12_teste-14-dias/dia-09_vendeu-80-mil-e-lucrou-1-340/slide-5.jpg"
+    ],
+    "legenda": "Loja cheia, R$ 80 mil em vendas e só R$ 1.340 de lucro. Nenhum gasto absurdo, só uma soma que ninguém fez.\n\nNo exemplo, os descontos levaram R$ 6 mil, mais de quatro vezes o lucro que sobrou. E os R$ 12 mil parados em estoque explicam por que o caixa ficou negativo mesmo com lucro.\n\nConta de exemplo, não promessa de ganho. Os valores mudam por cidade e segmento.\n\nManda para o seu sócio antes de fechar o mês.",
+    "hashtags": [
+      "#varejo",
+      "#lucro",
+      "#fluxodecaixa",
+      "#estoque",
+      "#pme"
+    ],
+    "hora": "18:30"
+  },
+  {
+    "id": "2026-12_teste-14-dias_dia-11",
+    "data": "2027-01-09",
+    "tema": "Taxa fixa da Shopee e kits",
+    "formato": "carrossel",
+    "imagens": [
+      "posts/2026-12_teste-14-dias/dia-11_taxa-fixa-da-shopee-e-kits/slide-1.jpg",
+      "posts/2026-12_teste-14-dias/dia-11_taxa-fixa-da-shopee-e-kits/slide-2.jpg",
+      "posts/2026-12_teste-14-dias/dia-11_taxa-fixa-da-shopee-e-kits/slide-3.jpg",
+      "posts/2026-12_teste-14-dias/dia-11_taxa-fixa-da-shopee-e-kits/slide-4.jpg",
+      "posts/2026-12_teste-14-dias/dia-11_taxa-fixa-da-shopee-e-kits/slide-5.jpg"
+    ],
+    "legenda": "Três itens de R$ 20 pagam a taxa fixa três vezes. No Kit Formal, a Shopee cobra como se fosse um item só.\n\nNa conta do post, são R$ 9 de diferença em uma venda de R$ 60, sem contar a comissão percentual, o imposto e o custo do produto.\n\nTaxa fixa de R$ 4,50 para itens de até R$ 79,99, vigente desde 01/10/2026. Fonte: Central do Vendedor da Shopee, consultada em 30/12/2026. Contas CPF podem ter cobrança extra. Valores de exemplo.\n\nManda para quem cuida dos seus anúncios.",
+    "hashtags": [
+      "#shopee",
+      "#marketplace",
+      "#ecommerce",
+      "#margem",
+      "#precificacao"
+    ],
+    "hora": "18:30"
+  },
+  {
+    "id": "2026-12_teste-14-dias_dia-13",
+    "data": "2027-01-11",
+    "tema": "Ponto de equilíbrio com desconto",
+    "formato": "carrossel",
+    "imagens": [
+      "posts/2026-12_teste-14-dias/dia-13_ponto-de-equilibrio-com-desconto/slide-1.jpg",
+      "posts/2026-12_teste-14-dias/dia-13_ponto-de-equilibrio-com-desconto/slide-2.jpg",
+      "posts/2026-12_teste-14-dias/dia-13_ponto-de-equilibrio-com-desconto/slide-3.jpg",
+      "posts/2026-12_teste-14-dias/dia-13_ponto-de-equilibrio-com-desconto/slide-4.jpg",
+      "posts/2026-12_teste-14-dias/dia-13_ponto-de-equilibrio-com-desconto/slide-5.jpg"
+    ],
+    "legenda": "Baixar o preço em 10% pode obrigar a sua loja a vender 20% a mais só para não ter prejuízo.\n\nCom R$ 24 mil de despesa fixa e margem de contribuição de 40%, a loja empata em R$ 60 mil. Com o desconto em tudo, a margem cai para 33,3% e o empate sobe para R$ 72 mil. A conta supõe que mercadoria, imposto e taxas por unidade não mudam.\n\nConta de exemplo, não promessa de ganho. Os valores mudam por cidade e segmento.\n\nSalva para calcular a meta antes da próxima promoção.",
+    "hashtags": [
+      "#pontodeequilibrio",
+      "#margem",
+      "#varejo",
+      "#lucro",
+      "#pme"
+    ],
+    "hora": "18:30"
   }
 ]
